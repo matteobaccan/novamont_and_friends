@@ -38,6 +38,7 @@ export const EVENTI_ICONA = {
     scoredPenalties: { chiave: 'gol', peso: 3 },
     assists: { chiave: 'assist', peso: 1 },
     softAssists: { chiave: 'assist', peso: 1 },
+    goldAssists: { chiave: 'assist', peso: 1 },
     yellowCards: { chiave: 'amm', peso: -0.5 },
     concededGoals: { chiave: 'golSubiti', peso: -1 },
     manOfTheMatch: { chiave: null, peso: 0 }       // migliore in campo: non muove il voto

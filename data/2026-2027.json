@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "9 Novembre 2026, 16:45",
+  "lastUpdate": "26 Novembre 2026, 18:45",
   "season": "2026-2027",
   "teams": [
     {
@@ -955,6 +955,11 @@
       "role": "C",
       "serieA": "Milan"
     },
+    "7220": {
+      "name": "Belghali",
+      "role": "D",
+      "serieA": "Torino"
+    },
     "7223": {
       "name": "Vergara",
       "role": "C",
@@ -1534,6 +1539,230 @@
           7120,
           2038,
           5436
+        ],
+        "Real Ichnusa": [
+          4312,
+          2815,
+          6813,
+          2120,
+          5877,
+          5833,
+          7485,
+          6660,
+          4998,
+          5526,
+          2514,
+          7126,
+          2848,
+          5791,
+          5685,
+          7078,
+          4777,
+          2423,
+          7223,
+          6646,
+          7017,
+          6204,
+          4371,
+          2137,
+          6434
+        ],
+        "Ultimo": [
+          7048,
+          610,
+          5841,
+          5739,
+          2816,
+          6821,
+          6042,
+          1852,
+          6989,
+          7181,
+          554,
+          2194,
+          5792,
+          6684,
+          7203,
+          2606,
+          6151,
+          5422,
+          152,
+          6669,
+          4463,
+          6215,
+          2764,
+          6904,
+          608
+        ],
+        "Team24": [
+          2845,
+          572,
+          2170,
+          6021,
+          7469,
+          4925,
+          6642,
+          6495,
+          5851,
+          6659,
+          6867,
+          5504,
+          4465,
+          1933,
+          2528,
+          6372,
+          2379,
+          5687,
+          2766,
+          531,
+          6052,
+          6435,
+          6060,
+          4896,
+          2061
+        ],
+        "Cusiana": [
+          6966,
+          4431,
+          133,
+          5838,
+          6047,
+          4976,
+          5555,
+          2296,
+          6956,
+          5862,
+          5514,
+          6677,
+          6884,
+          4911,
+          5131,
+          5589,
+          4287,
+          4973,
+          5844,
+          2832,
+          5585,
+          7374,
+          7600,
+          7252,
+          6752
+        ],
+        "SM Frattese": [
+          632,
+          2167,
+          2517,
+          2788,
+          4317,
+          4360,
+          4856,
+          4887,
+          4964,
+          5022,
+          5036,
+          5520,
+          5675,
+          5694,
+          5951,
+          6344,
+          6397,
+          6531,
+          6844,
+          6869,
+          6908,
+          6967,
+          7071,
+          7351,
+          7436,
+          7556
+        ],
+        "Shakhtar Donuts": [
+          1870,
+          2521,
+          4236,
+          4409,
+          4871,
+          4952,
+          5007,
+          5119,
+          5507,
+          5620,
+          5637,
+          5878,
+          6274,
+          6462,
+          6485,
+          6572,
+          6664,
+          6727,
+          7023,
+          7294,
+          7311,
+          7472,
+          7484,
+          7546,
+          7551,
+          7599
+        ],
+        "Real Pattagghiu": [
+          6482,
+          7337,
+          7534,
+          4159,
+          6217,
+          5365,
+          5831,
+          256,
+          4263,
+          4734,
+          5750,
+          4870,
+          5823,
+          5559,
+          6206,
+          6010,
+          6398,
+          1850,
+          6833,
+          5995,
+          6675,
+          309,
+          4359,
+          5734,
+          7523
+        ]
+      }
+    },
+    {
+      "fromRound": 8,
+      "teams": {
+        "Partizan Tirana": [
+          184,
+          254,
+          536,
+          1926,
+          2038,
+          2097,
+          2814,
+          4137,
+          4179,
+          4378,
+          4401,
+          4657,
+          4807,
+          4923,
+          4994,
+          5116,
+          5436,
+          5641,
+          5761,
+          5800,
+          6618,
+          6875,
+          7120,
+          7220,
+          7314,
+          7347
         ],
         "Real Ichnusa": [
           4312,
@@ -10852,6 +11081,1315 @@
           "awayIdealScore": 76
         }
       ]
+    },
+    {
+      "round": 8,
+      "date": "Novembre 2026",
+      "matches": [
+        {
+          "id": 1,
+          "homeTeam": "Real Ichnusa",
+          "awayTeam": "Real Pattagghiu",
+          "homeScore": 78,
+          "awayScore": 88.5,
+          "homeIdealScore": 83.5,
+          "awayIdealScore": 92,
+          "commentary": {
+            "corelli": "Festival del gol e riscatto immediato della capolista! Il Real Pattagghiu espugna il campo del Real Ichnusa per 4-3, 88.5 a 78: doppiette scatenate di Varela e De Ketelaere, più i sigilli di Da Cunha e Kessiè su rigore! Allungo a +4 in vetta!",
+            "bergamotti": "Fabio, una partita d'altri tempi: al Real Ichnusa non sono bastati i tre gol a centrocampo di McTominay, Frattesi e Pulisic, perché in panchina è rimasto anche il +3 di Koopmeiners da 10.5 mentre davanti il tridente si è fermato al 6. Il Pattagghiu ha assorbito le assenze di Bisseck e Mbangula pescando Juan Jesus e Fazzini e dilagando con un attacco da 33.5 punti. Con le formazioni ideali sarebbe finita 4-5."
+          },
+          "lineups": {
+            "home": [
+              {
+                "p": 4312,
+                "t": "s",
+                "v": 6,
+                "b": 5,
+                "e": {
+                  "golSubiti": 1
+                }
+              },
+              {
+                "p": 4998,
+                "t": "s",
+                "v": 5.5,
+                "b": 5.5
+              },
+              {
+                "p": 7485,
+                "t": "s",
+                "v": 6.5,
+                "b": 6.5
+              },
+              {
+                "p": 5833,
+                "t": "s",
+                "v": 6.5,
+                "b": 6.5
+              },
+              {
+                "p": 4777,
+                "t": "s",
+                "v": 7,
+                "b": 10,
+                "e": {
+                  "gol": 1
+                }
+              },
+              {
+                "p": 2848,
+                "t": "s",
+                "v": 7,
+                "b": 10,
+                "e": {
+                  "gol": 1
+                }
+              },
+              {
+                "p": 7078,
+                "t": "s",
+                "v": 5,
+                "b": 5
+              },
+              {
+                "p": 2423,
+                "t": "s",
+                "v": 7.5,
+                "b": 10.5,
+                "e": {
+                  "gol": 1
+                }
+              },
+              {
+                "p": 7017,
+                "t": "s",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 6204,
+                "t": "s",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 6646,
+                "t": "s",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 2815,
+                "t": "b"
+              },
+              {
+                "p": 6813,
+                "t": "b"
+              },
+              {
+                "p": 7126,
+                "t": "b",
+                "v": 6.5,
+                "b": 6.5
+              },
+              {
+                "p": 5791,
+                "t": "b",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 5685,
+                "t": "b",
+                "v": 7.5,
+                "b": 10.5,
+                "e": {
+                  "gol": 1
+                }
+              },
+              {
+                "p": 7223,
+                "t": "b",
+                "sv": true
+              },
+              {
+                "p": 2137,
+                "t": "b",
+                "sv": true
+              },
+              {
+                "p": 4371,
+                "t": "b",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 6434,
+                "t": "b"
+              },
+              {
+                "p": 2120,
+                "t": "b",
+                "v": 5,
+                "b": 5
+              },
+              {
+                "p": 2514,
+                "t": "b"
+              },
+              {
+                "p": 6660,
+                "t": "b",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 5526,
+                "t": "b",
+                "v": 4,
+                "b": 3.5,
+                "e": {
+                  "amm": 1
+                }
+              },
+              {
+                "p": 5877,
+                "t": "b",
+                "v": 5.5,
+                "b": 5,
+                "e": {
+                  "amm": 1
+                }
+              }
+            ],
+            "away": [
+              {
+                "p": 6482,
+                "t": "s",
+                "v": 6.5,
+                "b": 6.5
+              },
+              {
+                "p": 5365,
+                "t": "s",
+                "v": 4.5,
+                "b": 4,
+                "e": {
+                  "amm": 1
+                }
+              },
+              {
+                "p": 6217,
+                "t": "out"
+              },
+              {
+                "p": 5750,
+                "t": "s",
+                "v": 6.5,
+                "b": 6.5
+              },
+              {
+                "p": 5559,
+                "t": "s",
+                "v": 7,
+                "b": 10,
+                "e": {
+                  "gol": 1
+                }
+              },
+              {
+                "p": 6833,
+                "t": "out",
+                "sv": true
+              },
+              {
+                "p": 6398,
+                "t": "s",
+                "v": 6.5,
+                "b": 7.5,
+                "e": {
+                  "assist": 1
+                }
+              },
+              {
+                "p": 1850,
+                "t": "s",
+                "v": 6.5,
+                "b": 9.5,
+                "e": {
+                  "gol": 1
+                }
+              },
+              {
+                "p": 7523,
+                "t": "s",
+                "v": 8,
+                "b": 14,
+                "e": {
+                  "gol": 2
+                }
+              },
+              {
+                "p": 309,
+                "t": "s",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 5995,
+                "t": "s",
+                "v": 7.5,
+                "b": 13.5,
+                "e": {
+                  "gol": 2
+                }
+              },
+              {
+                "p": 7337,
+                "t": "b"
+              },
+              {
+                "p": 256,
+                "t": "in",
+                "v": 5,
+                "b": 5
+              },
+              {
+                "p": 5831,
+                "t": "b",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 4159,
+                "t": "b",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 4263,
+                "t": "b",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 6010,
+                "t": "in",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 4870,
+                "t": "b",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 5823,
+                "t": "b",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 6206,
+                "t": "b",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 5734,
+                "t": "b",
+                "v": 6.5,
+                "b": 6.5
+              },
+              {
+                "p": 4359,
+                "t": "b",
+                "sv": true
+              }
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "homeTeam": "Shakhtar Donuts",
+          "awayTeam": "Team24",
+          "homeScore": 69,
+          "awayScore": 71,
+          "homeIdealScore": 76,
+          "awayIdealScore": 77.5,
+          "commentary": {
+            "corelli": "Pareggio ad alta tensione nello scontro diretto d'alta quota! 1-1 tra Shakhtar Donuts e Team24, 69 a 71: la doppietta di assist di Couto e i passaggi vincenti di Lulli e Thuram rispondono al doppio assist di Rabiot e a quello di Moreira!",
+            "bergamotti": "Fabio, un punto per parte ma quanti rimpianti sulle panchine: lo Shakhtar ha lasciato fuori il gol di Robinson da 10.5 e il 7 di Barella, pagando i due gol subiti da Muric e il 5 della coppia Adams-Pellegrino. Dall'altra parte anche il Team24 ha dimenticato in panchina i 10 punti di Zaniolo. Con le formazioni ideali sarebbe finita 2-2."
+          },
+          "lineups": {
+            "home": [
+              {
+                "p": 4236,
+                "t": "s",
+                "v": 6,
+                "b": 4,
+                "e": {
+                  "golSubiti": 2
+                }
+              },
+              {
+                "p": 7294,
+                "t": "s",
+                "v": 5.5,
+                "b": 5.5
+              },
+              {
+                "p": 7599,
+                "t": "s",
+                "v": 6.5,
+                "b": 7.5,
+                "e": {
+                  "assist": 1
+                }
+              },
+              {
+                "p": 6727,
+                "t": "s",
+                "v": 7,
+                "b": 9,
+                "e": {
+                  "assist": 2
+                }
+              },
+              {
+                "p": 4409,
+                "t": "s",
+                "v": 6.5,
+                "b": 6.5
+              },
+              {
+                "p": 5507,
+                "t": "s",
+                "v": 5.5,
+                "b": 5.5
+              },
+              {
+                "p": 7472,
+                "t": "s",
+                "v": 5,
+                "b": 4.5,
+                "e": {
+                  "amm": 1
+                }
+              },
+              {
+                "p": 7551,
+                "t": "s",
+                "v": 5.5,
+                "b": 5.5
+              },
+              {
+                "p": 7484,
+                "t": "s",
+                "v": 5,
+                "b": 5
+              },
+              {
+                "p": 7023,
+                "t": "s",
+                "v": 5,
+                "b": 5
+              },
+              {
+                "p": 4871,
+                "t": "s",
+                "v": 7,
+                "b": 8,
+                "e": {
+                  "assist": 1
+                }
+              },
+              {
+                "p": 2521,
+                "t": "b",
+                "v": 5.5,
+                "b": 2.5,
+                "e": {
+                  "golSubiti": 3
+                }
+              },
+              {
+                "p": 6462,
+                "t": "b",
+                "v": 6.5,
+                "b": 5.5,
+                "e": {
+                  "golSubiti": 1
+                }
+              },
+              {
+                "p": 6664,
+                "t": "b",
+                "v": 5,
+                "b": 5
+              },
+              {
+                "p": 4952,
+                "t": "b",
+                "v": 4.5,
+                "b": 4,
+                "e": {
+                  "amm": 1
+                }
+              },
+              {
+                "p": 1870,
+                "t": "b",
+                "v": 7,
+                "b": 7
+              },
+              {
+                "p": 7311,
+                "t": "b",
+                "v": 5.5,
+                "b": 5.5
+              },
+              {
+                "p": 6274,
+                "t": "b"
+              },
+              {
+                "p": 5119,
+                "t": "b"
+              },
+              {
+                "p": 5878,
+                "t": "b"
+              },
+              {
+                "p": 6572,
+                "t": "b"
+              },
+              {
+                "p": 5637,
+                "t": "b"
+              },
+              {
+                "p": 7546,
+                "t": "b",
+                "v": 7.5,
+                "b": 10.5,
+                "e": {
+                  "gol": 1
+                }
+              }
+            ],
+            "away": [
+              {
+                "p": 2170,
+                "t": "s",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 6021,
+                "t": "s",
+                "v": 6.5,
+                "b": 6.5
+              },
+              {
+                "p": 6495,
+                "t": "s",
+                "v": 5.5,
+                "b": 5,
+                "e": {
+                  "amm": 1
+                }
+              },
+              {
+                "p": 6642,
+                "t": "s",
+                "v": 6.5,
+                "b": 6.5
+              },
+              {
+                "p": 1933,
+                "t": "s",
+                "v": 5.5,
+                "b": 5.5
+              },
+              {
+                "p": 5504,
+                "t": "s",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 6372,
+                "t": "s",
+                "v": 7,
+                "b": 8,
+                "e": {
+                  "assist": 1
+                }
+              },
+              {
+                "p": 2379,
+                "t": "s",
+                "v": 7.5,
+                "b": 9.5,
+                "e": {
+                  "assist": 2
+                }
+              },
+              {
+                "p": 4896,
+                "t": "s",
+                "v": 6.5,
+                "b": 6.5
+              },
+              {
+                "p": 6052,
+                "t": "s",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 6435,
+                "t": "s",
+                "v": 5.5,
+                "b": 5.5
+              },
+              {
+                "p": 572,
+                "t": "b"
+              },
+              {
+                "p": 2845,
+                "t": "b"
+              },
+              {
+                "p": 7469,
+                "t": "b"
+              },
+              {
+                "p": 6867,
+                "t": "b",
+                "sv": true
+              },
+              {
+                "p": 5851,
+                "t": "b",
+                "sv": true
+              },
+              {
+                "p": 4925,
+                "t": "b",
+                "v": 6.5,
+                "b": 6.5
+              },
+              {
+                "p": 6659,
+                "t": "b",
+                "sv": true
+              },
+              {
+                "p": 4465,
+                "t": "b"
+              },
+              {
+                "p": 5687,
+                "t": "b",
+                "v": 5.5,
+                "b": 5.5
+              },
+              {
+                "p": 2528,
+                "t": "b",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 2766,
+                "t": "b",
+                "v": 7,
+                "b": 10,
+                "e": {
+                  "gol": 1
+                }
+              },
+              {
+                "p": 2061,
+                "t": "b",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 6060,
+                "t": "b",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 531,
+                "t": "b",
+                "v": 5,
+                "b": 5
+              }
+            ]
+          }
+        },
+        {
+          "id": 3,
+          "homeTeam": "Partizan Tirana",
+          "awayTeam": "Ultimo",
+          "homeScore": 72,
+          "awayScore": 69.5,
+          "homeIdealScore": 74,
+          "awayIdealScore": 80,
+          "commentary": {
+            "corelli": "Torna a ruggire il PARTIZAN TIRANA! 2-1 su Ultimo, 72 a 69.5: Cissè colpisce ancora, Dimarco e Lang firmano gli assist decisivi e il PARTIZAN sorpassa il Real Ichnusa a quota 8!",
+            "bergamotti": "Fabio, a Ultimo non è bastato uno straordinario Wesley da 11 punti con tre assist: la squadra si è fermata a mezzo punto dal secondo gol, lasciando in panchina il gol di Jashari da 10 e il doppio assist di Zalewski da 9. Il PARTIZAN ha resistito nonostante i quattro gol subiti da Martinez, tenendo pure in panchina gli 8 punti di Taylor e il 7.5 di Zhegrova. Con le formazioni ideali sarebbe finita 2-3."
+          },
+          "lineups": {
+            "home": [
+              {
+                "p": 5116,
+                "t": "s",
+                "v": 7,
+                "b": 3,
+                "e": {
+                  "golSubiti": 4
+                }
+              },
+              {
+                "p": 254,
+                "t": "s",
+                "v": 6.5,
+                "b": 7.5,
+                "e": {
+                  "assist": 1
+                }
+              },
+              {
+                "p": 4807,
+                "t": "s",
+                "v": 6.5,
+                "b": 6.5
+              },
+              {
+                "p": 4994,
+                "t": "out",
+                "sv": true
+              },
+              {
+                "p": 7220,
+                "t": "s",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 184,
+                "t": "s",
+                "v": 6,
+                "b": 5.5,
+                "e": {
+                  "amm": 1
+                }
+              },
+              {
+                "p": 6618,
+                "t": "s",
+                "v": 7,
+                "b": 9.5,
+                "e": {
+                  "amm": 1,
+                  "gol": 1
+                }
+              },
+              {
+                "p": 536,
+                "t": "s",
+                "v": 6.5,
+                "b": 6.5
+              },
+              {
+                "p": 6875,
+                "t": "s",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 2038,
+                "t": "s",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 7120,
+                "t": "s",
+                "v": 6.5,
+                "b": 7.5,
+                "e": {
+                  "assist": 1
+                }
+              },
+              {
+                "p": 2814,
+                "t": "b"
+              },
+              {
+                "p": 1926,
+                "t": "b"
+              },
+              {
+                "p": 7347,
+                "t": "b",
+                "v": 5.5,
+                "b": 5.5
+              },
+              {
+                "p": 4923,
+                "t": "b",
+                "sv": true
+              },
+              {
+                "p": 7314,
+                "t": "b",
+                "v": 7,
+                "b": 8,
+                "e": {
+                  "assist": 1
+                }
+              },
+              {
+                "p": 5800,
+                "t": "b",
+                "sv": true
+              },
+              {
+                "p": 5761,
+                "t": "b",
+                "v": 6.5,
+                "b": 7.5,
+                "e": {
+                  "assist": 1
+                }
+              },
+              {
+                "p": 4179,
+                "t": "b"
+              },
+              {
+                "p": 4378,
+                "t": "in",
+                "v": 5,
+                "b": 5
+              },
+              {
+                "p": 5641,
+                "t": "b"
+              },
+              {
+                "p": 2097,
+                "t": "b"
+              },
+              {
+                "p": 4657,
+                "t": "b",
+                "v": 6,
+                "b": 6
+              }
+            ],
+            "away": [
+              {
+                "p": 5841,
+                "t": "s",
+                "v": 7,
+                "b": 6,
+                "e": {
+                  "golSubiti": 1
+                }
+              },
+              {
+                "p": 5739,
+                "t": "s",
+                "v": 6.5,
+                "b": 6.5
+              },
+              {
+                "p": 6042,
+                "t": "out"
+              },
+              {
+                "p": 7181,
+                "t": "s",
+                "v": 8,
+                "b": 11,
+                "e": {
+                  "assist": 3
+                }
+              },
+              {
+                "p": 5792,
+                "t": "s",
+                "v": 5.5,
+                "b": 5.5
+              },
+              {
+                "p": 2194,
+                "t": "s",
+                "v": 6.5,
+                "b": 6.5
+              },
+              {
+                "p": 2606,
+                "t": "s",
+                "v": 7,
+                "b": 7
+              },
+              {
+                "p": 6684,
+                "t": "s",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 4463,
+                "t": "s",
+                "v": 5,
+                "b": 5
+              },
+              {
+                "p": 2764,
+                "t": "out",
+                "sv": true
+              },
+              {
+                "p": 6904,
+                "t": "s",
+                "v": 5.5,
+                "b": 5.5
+              },
+              {
+                "p": 610,
+                "t": "b"
+              },
+              {
+                "p": 7048,
+                "t": "b"
+              },
+              {
+                "p": 554,
+                "t": "in",
+                "v": 5,
+                "b": 4.5,
+                "e": {
+                  "amm": 1
+                }
+              },
+              {
+                "p": 6989,
+                "t": "b",
+                "v": 5.5,
+                "b": 5.5
+              },
+              {
+                "p": 6821,
+                "t": "b",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 1852,
+                "t": "b",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 152,
+                "t": "b"
+              },
+              {
+                "p": 5422,
+                "t": "b",
+                "v": 7,
+                "b": 9,
+                "e": {
+                  "assist": 2
+                }
+              },
+              {
+                "p": 6151,
+                "t": "b",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 7203,
+                "t": "b",
+                "v": 7,
+                "b": 10,
+                "e": {
+                  "gol": 1
+                }
+              },
+              {
+                "p": 6215,
+                "t": "b"
+              },
+              {
+                "p": 608,
+                "t": "in",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 6669,
+                "t": "b"
+              }
+            ]
+          }
+        },
+        {
+          "id": 4,
+          "homeTeam": "Cusiana",
+          "awayTeam": "SM Frattese",
+          "homeScore": 93.5,
+          "awayScore": 92.5,
+          "homeIdealScore": 97,
+          "awayIdealScore": 96.5,
+          "commentary": {
+            "corelli": "Signori, la partita dell'anno! 5-5 leggendario tra Cusiana e SM Frattese, 93.5 a 92.5! Sette gol nell'attacco della Cusiana con il poker mostruoso di Malen da 21, la doppietta di Osmajic e il gol con assist di Woltemade; la Frattese risponde colpo su colpo con la tripletta di Francesco Pio Esposito da 17 e le reti di Ramon, Mora, Gonçalo Ramos e Kolo Muani!",
+            "bergamotti": "Fabio, 186 punti in due e dieci gol a referto, un autentico bombardamento: la Cusiana ha schierato un tridente da 46 punti complessivi, mentre la Frattese ha mandato a segno cinque titolari diversi toccando quota 92.5 fuori casa. Eppure entrambe avrebbero potuto segnare ancora di più con Birindelli e Rowe lasciati in panchina: con le formazioni ideali sarebbe finita 6-6."
+          },
+          "lineups": {
+            "home": [
+              {
+                "p": 133,
+                "t": "s",
+                "v": 6.5,
+                "b": 5.5,
+                "e": {
+                  "golSubiti": 1
+                }
+              },
+              {
+                "p": 5862,
+                "t": "s",
+                "v": 5,
+                "b": 4.5,
+                "e": {
+                  "amm": 1
+                }
+              },
+              {
+                "p": 5555,
+                "t": "s",
+                "v": 5.5,
+                "b": 5.5
+              },
+              {
+                "p": 2296,
+                "t": "s",
+                "v": 6.5,
+                "b": 6.5
+              },
+              {
+                "p": 6956,
+                "t": "s",
+                "v": 6,
+                "b": 5.5,
+                "e": {
+                  "amm": 1
+                }
+              },
+              {
+                "p": 4911,
+                "t": "s",
+                "v": 5.5,
+                "b": 5.5
+              },
+              {
+                "p": 4973,
+                "t": "s",
+                "v": 6.5,
+                "b": 6.5
+              },
+              {
+                "p": 5589,
+                "t": "s",
+                "v": 6.5,
+                "b": 6.5
+              },
+              {
+                "p": 6752,
+                "t": "s",
+                "v": 7.5,
+                "b": 11.5,
+                "e": {
+                  "gol": 1,
+                  "assist": 1
+                }
+              },
+              {
+                "p": 7600,
+                "t": "s",
+                "v": 7.5,
+                "b": 13.5,
+                "e": {
+                  "gol": 2
+                }
+              },
+              {
+                "p": 5585,
+                "t": "s",
+                "v": 9,
+                "b": 21,
+                "e": {
+                  "gol": 4
+                }
+              },
+              {
+                "p": 6966,
+                "t": "b",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 4431,
+                "t": "b"
+              },
+              {
+                "p": 6047,
+                "t": "b",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 5514,
+                "t": "b",
+                "v": 6.5,
+                "b": 6.5
+              },
+              {
+                "p": 5838,
+                "t": "b",
+                "v": 7,
+                "b": 7
+              },
+              {
+                "p": 4976,
+                "t": "b"
+              },
+              {
+                "p": 6884,
+                "t": "b"
+              },
+              {
+                "p": 5844,
+                "t": "b",
+                "v": 5.5,
+                "b": 5,
+                "e": {
+                  "amm": 1
+                }
+              },
+              {
+                "p": 5131,
+                "t": "b",
+                "v": 6.5,
+                "b": 6,
+                "e": {
+                  "amm": 1
+                }
+              },
+              {
+                "p": 4287,
+                "t": "b"
+              },
+              {
+                "p": 6677,
+                "t": "b"
+              },
+              {
+                "p": 7374,
+                "t": "b",
+                "v": 5.5,
+                "b": 5.5
+              },
+              {
+                "p": 2832,
+                "t": "b",
+                "sv": true
+              },
+              {
+                "p": 7252,
+                "t": "b",
+                "sv": true
+              }
+            ],
+            "away": [
+              {
+                "p": 4964,
+                "t": "s",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 6869,
+                "t": "s",
+                "v": 7.5,
+                "b": 10.5,
+                "e": {
+                  "gol": 1
+                }
+              },
+              {
+                "p": 6531,
+                "t": "s",
+                "v": 5,
+                "b": 5
+              },
+              {
+                "p": 2788,
+                "t": "s",
+                "v": 6.5,
+                "b": 6.5
+              },
+              {
+                "p": 2167,
+                "t": "s",
+                "v": 5.5,
+                "b": 5.5
+              },
+              {
+                "p": 7556,
+                "t": "s",
+                "v": 7,
+                "b": 10,
+                "e": {
+                  "gol": 1
+                }
+              },
+              {
+                "p": 2517,
+                "t": "s",
+                "v": 6.5,
+                "b": 6.5
+              },
+              {
+                "p": 7436,
+                "t": "s",
+                "v": 5.5,
+                "b": 5.5
+              },
+              {
+                "p": 6397,
+                "t": "s",
+                "v": 7,
+                "b": 10,
+                "e": {
+                  "gol": 1
+                }
+              },
+              {
+                "p": 7071,
+                "t": "s",
+                "v": 8,
+                "b": 17,
+                "e": {
+                  "gol": 3
+                }
+              },
+              {
+                "p": 5951,
+                "t": "s",
+                "v": 7,
+                "b": 10,
+                "e": {
+                  "gol": 1
+                }
+              },
+              {
+                "p": 6344,
+                "t": "b"
+              },
+              {
+                "p": 4360,
+                "t": "b",
+                "v": 6.5,
+                "b": 4.5,
+                "e": {
+                  "golSubiti": 2
+                }
+              },
+              {
+                "p": 5022,
+                "t": "b",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 4317,
+                "t": "b",
+                "v": 6.5,
+                "b": 6.5
+              },
+              {
+                "p": 5520,
+                "t": "b",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 5675,
+                "t": "b",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 4887,
+                "t": "b",
+                "v": 5,
+                "b": 5
+              },
+              {
+                "p": 5036,
+                "t": "b"
+              },
+              {
+                "p": 6908,
+                "t": "b"
+              },
+              {
+                "p": 6844,
+                "t": "b",
+                "v": 6.5,
+                "b": 7.5,
+                "e": {
+                  "assist": 1
+                }
+              },
+              {
+                "p": 632,
+                "t": "b"
+              },
+              {
+                "p": 5694,
+                "t": "b",
+                "v": 6,
+                "b": 6
+              },
+              {
+                "p": 6967,
+                "t": "b"
+              },
+              {
+                "p": 7351,
+                "t": "b"
+              }
+            ]
+          }
+        }
+      ],
+      "generalComment": "Giornata 8 spettacolare e la capolista Real Pattagghiu riprende subito la marcia: 4-3 in trasferta sul campo del Real Ichnusa (88.5 a 78) per salire a quota 19 e allungare a +4! Lo scontro d'alta classifica tra Shakhtar Donuts e Team24 finisce 1-1 (69 a 71), lasciando le due inseguitrici a 15 e 14 punti. Pirotecnico 5-5 da 10 gol complessivi tra Cusiana e SM Frattese (93.5 a 92.5, con poker di Malen e tripletta di Francesco Pio Esposito) che restano appaiate a quota 11, mentre il Partizan Tirana piega 2-1 Ultimo (72 a 69.5) e scavalca il Real Ichnusa portandosi a 8 punti."
     }
   ],
   "settings": {

@@ -1,145 +1,145 @@
 {
   "stagione": "2026-2027",
-  "ultimaGiornata": 7,
+  "ultimaGiornata": 8,
   "modello": {
     "resa": {
       "tutti": {
-        "voti": 856,
-        "erroreMedio": 1.34,
-        "distorsione": -0.08
+        "voti": 997,
+        "erroreMedio": 1.35,
+        "distorsione": -0.04
       },
       "P": {
-        "voti": 73,
-        "erroreMedio": 1.34,
-        "distorsione": -0.32
+        "voti": 85,
+        "erroreMedio": 1.26,
+        "distorsione": -0.25
       },
       "D": {
-        "voti": 300,
-        "erroreMedio": 0.81,
+        "voti": 348,
+        "erroreMedio": 0.82,
         "distorsione": -0.03
       },
       "C": {
-        "voti": 279,
-        "erroreMedio": 1.58,
-        "distorsione": -0.11
+        "voti": 328,
+        "erroreMedio": 1.55,
+        "distorsione": -0.09
       },
       "A": {
-        "voti": 204,
-        "erroreMedio": 1.81,
-        "distorsione": -0.03
+        "voti": 236,
+        "erroreMedio": 1.9,
+        "distorsione": 0.11
       }
     },
     "gioca": {
-      "giocatori": 1202,
-      "brier": 0.061,
-      "attesiInCampo": 854.1,
-      "inCampo": 856
+      "giocatori": 1404,
+      "brier": 0.071,
+      "attesiInCampo": 985.1,
+      "inCampo": 997
     }
   },
   "allenatori": [
     {
       "squadra": "Ultimo",
-      "giornate": 6,
-      "schierata": 405,
-      "consigliata": 395.5,
-      "ideale": 371.5,
+      "giornate": 7,
+      "schierata": 474.5,
+      "consigliata": 469.5,
+      "ideale": 451.5,
       "meglio": 3,
       "pari": 0,
-      "peggio": 3,
-      "inComune": 7,
-      "differenza": 9.5,
-      "mediaDifferenza": 1.58
-    },
-    {
-      "squadra": "Shakhtar Donuts",
-      "giornate": 6,
-      "schierata": 440,
-      "consigliata": 436,
-      "ideale": 486,
-      "meglio": 2,
-      "pari": 1,
-      "peggio": 3,
-      "inComune": 7.7,
-      "differenza": 4,
-      "mediaDifferenza": 0.67
+      "peggio": 4,
+      "inComune": 6.9,
+      "differenza": 5,
+      "mediaDifferenza": 0.71
     },
     {
       "squadra": "Team24",
-      "giornate": 6,
-      "schierata": 432.5,
-      "consigliata": 430,
-      "ideale": 488,
-      "meglio": 2,
+      "giornate": 7,
+      "schierata": 503.5,
+      "consigliata": 500.5,
+      "ideale": 565.5,
+      "meglio": 3,
       "pari": 2,
       "peggio": 2,
-      "inComune": 7.8,
-      "differenza": 2.5,
-      "mediaDifferenza": 0.42
+      "inComune": 7.6,
+      "differenza": 3,
+      "mediaDifferenza": 0.43
     },
     {
       "squadra": "Cusiana",
-      "giornate": 6,
-      "schierata": 406,
-      "consigliata": 405,
-      "ideale": 445.5,
+      "giornate": 7,
+      "schierata": 498,
+      "consigliata": 497,
+      "ideale": 542.5,
       "meglio": 3,
-      "pari": 0,
+      "pari": 1,
       "peggio": 3,
-      "inComune": 6.8,
+      "inComune": 7,
       "differenza": 1,
-      "mediaDifferenza": 0.17
+      "mediaDifferenza": 0.14
+    },
+    {
+      "squadra": "Shakhtar Donuts",
+      "giornate": 7,
+      "schierata": 506,
+      "consigliata": 507.5,
+      "ideale": 562,
+      "meglio": 2,
+      "pari": 1,
+      "peggio": 4,
+      "inComune": 7.6,
+      "differenza": -1.5,
+      "mediaDifferenza": -0.21
     },
     {
       "squadra": "Real Ichnusa",
-      "giornate": 6,
-      "schierata": 438,
-      "consigliata": 444,
-      "ideale": 473,
-      "meglio": 0,
+      "giornate": 7,
+      "schierata": 515,
+      "consigliata": 519.5,
+      "ideale": 556.5,
+      "meglio": 1,
       "pari": 1,
       "peggio": 5,
-      "inComune": 9.2,
-      "differenza": -6,
-      "mediaDifferenza": -1
+      "inComune": 9.3,
+      "differenza": -4.5,
+      "mediaDifferenza": -0.64
     },
     {
       "squadra": "Partizan Tirana",
-      "giornate": 6,
-      "schierata": 416,
-      "consigliata": 425.5,
-      "ideale": 301,
+      "giornate": 7,
+      "schierata": 485,
+      "consigliata": 497.5,
+      "ideale": 375,
       "meglio": 1,
       "pari": 2,
-      "peggio": 3,
+      "peggio": 4,
       "inComune": 8.3,
-      "differenza": -9.5,
-      "mediaDifferenza": -1.58
+      "differenza": -12.5,
+      "mediaDifferenza": -1.79
     },
     {
       "squadra": "SM Frattese",
-      "giornate": 6,
-      "schierata": 426.5,
-      "consigliata": 439.5,
-      "ideale": 476,
+      "giornate": 7,
+      "schierata": 519,
+      "consigliata": 533,
+      "ideale": 572.5,
       "meglio": 0,
       "pari": 0,
-      "peggio": 6,
-      "inComune": 8.2,
-      "differenza": -13,
-      "mediaDifferenza": -2.17
+      "peggio": 7,
+      "inComune": 8.4,
+      "differenza": -14,
+      "mediaDifferenza": -2
     },
     {
       "squadra": "Real Pattagghiu",
-      "giornate": 6,
-      "schierata": 442.5,
-      "consigliata": 470,
-      "ideale": 501.5,
+      "giornate": 7,
+      "schierata": 531,
+      "consigliata": 558.5,
+      "ideale": 593.5,
       "meglio": 1,
-      "pari": 1,
+      "pari": 2,
       "peggio": 4,
-      "inComune": 8.2,
+      "inComune": 8,
       "differenza": -27.5,
-      "mediaDifferenza": -4.58
+      "mediaDifferenza": -3.93
     }
   ],
   "giornate": [
@@ -6770,6 +6770,1121 @@
           "brier": 0.095,
           "attesiInCampo": 128.5,
           "inCampo": 143
+        }
+      }
+    },
+    {
+      "giornata": 8,
+      "probabiliDel": "2026-11-09T15:49:00.253Z",
+      "parametri": {
+        "GIORNATE_PRIOR": 4,
+        "PESO_FORMA": 0.4,
+        "EPS_MODULO": 1,
+        "VOTO_RIPIEGO": 4.5,
+        "PESO_CONTESTO": 0.03,
+        "SCALA_FORMA": 1,
+        "BONUS_RIGORE_PARTITA": 0.35,
+        "PROB_FUORI_LISTA": 0.15,
+        "PROB_INFORTUNATO": 0.03,
+        "GIORNI_PROBABILI_AFFIDABILI": 2,
+        "PESO_STORICO_PER_GIORNO": 0,
+        "PESO_STORICO_MAX": 0.5
+      },
+      "squadre": [
+        {
+          "squadra": "Real Ichnusa",
+          "schierata": 77,
+          "consigliata": 75.5,
+          "formazioni": {
+            "schierata": {
+              "punti": [
+                {
+                  "p": 4312,
+                  "fv": 5,
+                  "a": 5.1
+                },
+                {
+                  "p": 4998,
+                  "fv": 5.5,
+                  "a": 6
+                },
+                {
+                  "p": 7485,
+                  "fv": 6.5,
+                  "a": 5.8
+                },
+                {
+                  "p": 5833,
+                  "fv": 6.5,
+                  "a": 6.7
+                },
+                {
+                  "p": 4777,
+                  "fv": 10,
+                  "a": 6.8
+                },
+                {
+                  "p": 2848,
+                  "fv": 10,
+                  "a": 6.7
+                },
+                {
+                  "p": 7078,
+                  "fv": 5,
+                  "a": 6.5
+                },
+                {
+                  "p": 2423,
+                  "fv": 10.5,
+                  "a": 7.8
+                },
+                {
+                  "p": 7017,
+                  "fv": 6,
+                  "a": 7.2
+                },
+                {
+                  "p": 6204,
+                  "fv": 6,
+                  "a": 6.7
+                },
+                {
+                  "p": 6646,
+                  "fv": 6,
+                  "a": 6.3
+                }
+              ],
+              "scoperti": []
+            },
+            "consigliata": {
+              "punti": [
+                {
+                  "p": 4312,
+                  "fv": 5,
+                  "a": 5.1
+                },
+                {
+                  "p": 5833,
+                  "fv": 6.5,
+                  "a": 6.7
+                },
+                {
+                  "p": 2120,
+                  "fv": 5,
+                  "a": 6.2
+                },
+                {
+                  "p": 4998,
+                  "fv": 5.5,
+                  "a": 6
+                },
+                {
+                  "p": 2423,
+                  "fv": 10.5,
+                  "a": 7.8
+                },
+                {
+                  "p": 4777,
+                  "fv": 10,
+                  "a": 6.8
+                },
+                {
+                  "p": 2848,
+                  "fv": 10,
+                  "a": 6.7
+                },
+                {
+                  "p": 7078,
+                  "fv": 5,
+                  "a": 6.5
+                },
+                {
+                  "p": 7017,
+                  "fv": 6,
+                  "a": 7.2
+                },
+                {
+                  "p": 6204,
+                  "fv": 6,
+                  "a": 6.7
+                },
+                {
+                  "p": 6646,
+                  "fv": 6,
+                  "a": 6.3
+                }
+              ],
+              "scoperti": []
+            }
+          },
+          "ideale": 83.5,
+          "attesoSchierata": 71.71,
+          "attesoConsigliata": 72.07,
+          "inComune": 10
+        },
+        {
+          "squadra": "Real Pattagghiu",
+          "schierata": 88.5,
+          "consigliata": 88.5,
+          "formazioni": {
+            "schierata": {
+              "punti": [
+                {
+                  "p": 6482,
+                  "fv": 6.5,
+                  "a": 5.7
+                },
+                {
+                  "p": 5365,
+                  "fv": 4,
+                  "a": 5.4
+                },
+                {
+                  "p": 256,
+                  "fv": 5,
+                  "al": 6217,
+                  "a": 5.3
+                },
+                {
+                  "p": 5750,
+                  "fv": 6.5,
+                  "a": 5.9
+                },
+                {
+                  "p": 5559,
+                  "fv": 10,
+                  "a": 7.1
+                },
+                {
+                  "p": 6010,
+                  "fv": 6,
+                  "al": 6833,
+                  "a": 5.4
+                },
+                {
+                  "p": 6398,
+                  "fv": 7.5,
+                  "a": 8.4
+                },
+                {
+                  "p": 1850,
+                  "fv": 9.5,
+                  "a": 6.5
+                },
+                {
+                  "p": 7523,
+                  "fv": 14,
+                  "a": 8.5
+                },
+                {
+                  "p": 309,
+                  "fv": 6,
+                  "a": 5.2
+                },
+                {
+                  "p": 5995,
+                  "fv": 13.5,
+                  "a": 6.6
+                }
+              ],
+              "scoperti": []
+            },
+            "consigliata": {
+              "punti": [
+                {
+                  "p": 6482,
+                  "fv": 6.5,
+                  "a": 5.7
+                },
+                {
+                  "p": 5750,
+                  "fv": 6.5,
+                  "a": 5.9
+                },
+                {
+                  "p": 4159,
+                  "fv": 6,
+                  "a": 5.9
+                },
+                {
+                  "p": 5831,
+                  "fv": 6,
+                  "a": 5.6
+                },
+                {
+                  "p": 6398,
+                  "fv": 7.5,
+                  "a": 8.4
+                },
+                {
+                  "p": 4870,
+                  "fv": 6,
+                  "al": 6833,
+                  "a": 6.1
+                },
+                {
+                  "p": 5559,
+                  "fv": 10,
+                  "a": 7.1
+                },
+                {
+                  "p": 6206,
+                  "fv": 6,
+                  "a": 6.7
+                },
+                {
+                  "p": 7523,
+                  "fv": 14,
+                  "a": 8.5
+                },
+                {
+                  "p": 5734,
+                  "fv": 6.5,
+                  "a": 7
+                },
+                {
+                  "p": 5995,
+                  "fv": 13.5,
+                  "a": 6.6
+                }
+              ],
+              "scoperti": []
+            }
+          },
+          "ideale": 92,
+          "attesoSchierata": 71.92,
+          "attesoConsigliata": 74.59,
+          "inComune": 7
+        },
+        {
+          "squadra": "Shakhtar Donuts",
+          "schierata": 66,
+          "consigliata": 71.5,
+          "formazioni": {
+            "schierata": {
+              "punti": [
+                {
+                  "p": 4236,
+                  "fv": 4,
+                  "a": 3.9
+                },
+                {
+                  "p": 7294,
+                  "fv": 5.5,
+                  "a": 5.3
+                },
+                {
+                  "p": 7599,
+                  "fv": 7.5,
+                  "a": 6.5
+                },
+                {
+                  "p": 6727,
+                  "fv": 9,
+                  "a": 6.1
+                },
+                {
+                  "p": 4409,
+                  "fv": 6.5,
+                  "a": 6
+                },
+                {
+                  "p": 5507,
+                  "fv": 5.5,
+                  "a": 5.5
+                },
+                {
+                  "p": 7472,
+                  "fv": 4.5,
+                  "a": 8.2
+                },
+                {
+                  "p": 7551,
+                  "fv": 5.5,
+                  "a": 7.2
+                },
+                {
+                  "p": 7484,
+                  "fv": 5,
+                  "a": 5.8
+                },
+                {
+                  "p": 7023,
+                  "fv": 5,
+                  "a": 6.6
+                },
+                {
+                  "p": 4871,
+                  "fv": 8,
+                  "a": 7.4
+                }
+              ],
+              "scoperti": []
+            },
+            "consigliata": {
+              "punti": [
+                {
+                  "p": 2521,
+                  "fv": 2.5,
+                  "a": 4.1
+                },
+                {
+                  "p": 7599,
+                  "fv": 7.5,
+                  "a": 6.5
+                },
+                {
+                  "p": 6727,
+                  "fv": 9,
+                  "a": 6.1
+                },
+                {
+                  "p": 4409,
+                  "fv": 6.5,
+                  "a": 6
+                },
+                {
+                  "p": 7472,
+                  "fv": 4.5,
+                  "a": 8.2
+                },
+                {
+                  "p": 7551,
+                  "fv": 5.5,
+                  "a": 7.2
+                },
+                {
+                  "p": 1870,
+                  "fv": 7,
+                  "a": 6
+                },
+                {
+                  "p": 7311,
+                  "fv": 5.5,
+                  "al": 5119,
+                  "a": 5.7
+                },
+                {
+                  "p": 4871,
+                  "fv": 8,
+                  "a": 7.4
+                },
+                {
+                  "p": 7023,
+                  "fv": 5,
+                  "a": 6.6
+                },
+                {
+                  "p": 7546,
+                  "fv": 10.5,
+                  "a": 6.6
+                }
+              ],
+              "scoperti": []
+            }
+          },
+          "ideale": 76,
+          "attesoSchierata": 68.53,
+          "attesoConsigliata": 70.43,
+          "inComune": 7
+        },
+        {
+          "squadra": "Team24",
+          "schierata": 71,
+          "consigliata": 70.5,
+          "formazioni": {
+            "schierata": {
+              "punti": [
+                {
+                  "p": 2170,
+                  "fv": 6,
+                  "a": 5.1
+                },
+                {
+                  "p": 6021,
+                  "fv": 6.5,
+                  "a": 5.2
+                },
+                {
+                  "p": 6495,
+                  "fv": 5,
+                  "a": 5.5
+                },
+                {
+                  "p": 6642,
+                  "fv": 6.5,
+                  "a": 5.6
+                },
+                {
+                  "p": 1933,
+                  "fv": 5.5,
+                  "a": 5.9
+                },
+                {
+                  "p": 5504,
+                  "fv": 6,
+                  "a": 5.7
+                },
+                {
+                  "p": 6372,
+                  "fv": 8,
+                  "a": 7.9
+                },
+                {
+                  "p": 2379,
+                  "fv": 9.5,
+                  "a": 8.3
+                },
+                {
+                  "p": 4896,
+                  "fv": 6.5,
+                  "a": 6.5
+                },
+                {
+                  "p": 6052,
+                  "fv": 6,
+                  "a": 6.8
+                },
+                {
+                  "p": 6435,
+                  "fv": 5.5,
+                  "a": 7.8
+                }
+              ],
+              "scoperti": []
+            },
+            "consigliata": {
+              "punti": [
+                {
+                  "p": 2170,
+                  "fv": 6,
+                  "a": 5.1
+                },
+                {
+                  "p": 6495,
+                  "fv": 5,
+                  "al": 6659,
+                  "a": 5.5
+                },
+                {
+                  "p": 6642,
+                  "fv": 6.5,
+                  "a": 5.6
+                },
+                {
+                  "p": 6021,
+                  "fv": 6.5,
+                  "al": 5851,
+                  "a": 5.2
+                },
+                {
+                  "p": 2379,
+                  "fv": 9.5,
+                  "a": 8.3
+                },
+                {
+                  "p": 6372,
+                  "fv": 8,
+                  "a": 7.9
+                },
+                {
+                  "p": 5687,
+                  "fv": 5.5,
+                  "a": 6.4
+                },
+                {
+                  "p": 2528,
+                  "fv": 6,
+                  "a": 6.3
+                },
+                {
+                  "p": 6435,
+                  "fv": 5.5,
+                  "a": 7.8
+                },
+                {
+                  "p": 6060,
+                  "fv": 6,
+                  "a": 6.9
+                },
+                {
+                  "p": 6052,
+                  "fv": 6,
+                  "a": 6.8
+                }
+              ],
+              "scoperti": []
+            }
+          },
+          "ideale": 77.5,
+          "attesoSchierata": 70.34,
+          "attesoConsigliata": 72.24,
+          "inComune": 6
+        },
+        {
+          "squadra": "Partizan Tirana",
+          "schierata": 69,
+          "consigliata": 72,
+          "formazioni": {
+            "schierata": {
+              "punti": [
+                {
+                  "p": 5116,
+                  "fv": 3,
+                  "a": 4.7
+                },
+                {
+                  "p": 254,
+                  "fv": 7.5,
+                  "a": 5.7
+                },
+                {
+                  "p": 4807,
+                  "fv": 6.5,
+                  "a": 6.4
+                },
+                {
+                  "p": 4378,
+                  "fv": 5,
+                  "al": 4994,
+                  "a": 4.9
+                },
+                {
+                  "p": 7220,
+                  "fv": 6
+                },
+                {
+                  "p": 184,
+                  "fv": 5.5,
+                  "a": 6.6
+                },
+                {
+                  "p": 6618,
+                  "fv": 9.5,
+                  "a": 7.1
+                },
+                {
+                  "p": 536,
+                  "fv": 6.5,
+                  "a": 6.7
+                },
+                {
+                  "p": 6875,
+                  "fv": 6,
+                  "a": 7.3
+                },
+                {
+                  "p": 2038,
+                  "fv": 6,
+                  "a": 7.2
+                },
+                {
+                  "p": 7120,
+                  "fv": 7.5,
+                  "a": 6.2
+                }
+              ],
+              "scoperti": []
+            },
+            "consigliata": {
+              "punti": [
+                {
+                  "p": 5116,
+                  "fv": 3,
+                  "a": 4.7
+                },
+                {
+                  "p": 4807,
+                  "fv": 6.5,
+                  "a": 6.4
+                },
+                {
+                  "p": 4657,
+                  "fv": 6,
+                  "a": 5.9
+                },
+                {
+                  "p": 254,
+                  "fv": 7.5,
+                  "a": 5.7
+                },
+                {
+                  "p": 7314,
+                  "fv": 8,
+                  "a": 7.9
+                },
+                {
+                  "p": 6875,
+                  "fv": 6,
+                  "a": 7.3
+                },
+                {
+                  "p": 6618,
+                  "fv": 9.5,
+                  "a": 7.1
+                },
+                {
+                  "p": 536,
+                  "fv": 6.5,
+                  "a": 6.7
+                },
+                {
+                  "p": 2038,
+                  "fv": 6,
+                  "a": 7.2
+                },
+                {
+                  "p": 7120,
+                  "fv": 7.5,
+                  "a": 6.2
+                },
+                {
+                  "p": 7347,
+                  "fv": 5.5,
+                  "al": 4923,
+                  "a": 5.4
+                }
+              ],
+              "scoperti": []
+            }
+          },
+          "ideale": 74,
+          "attesoSchierata": null,
+          "attesoConsigliata": 71.01,
+          "inComune": 8
+        },
+        {
+          "squadra": "Ultimo",
+          "schierata": 69.5,
+          "consigliata": 74,
+          "formazioni": {
+            "schierata": {
+              "punti": [
+                {
+                  "p": 5841,
+                  "fv": 6,
+                  "a": 4.6
+                },
+                {
+                  "p": 5739,
+                  "fv": 6.5,
+                  "a": 5.9
+                },
+                {
+                  "p": 554,
+                  "fv": 4.5,
+                  "al": 6042,
+                  "a": 5.3
+                },
+                {
+                  "p": 7181,
+                  "fv": 11,
+                  "a": 6.1
+                },
+                {
+                  "p": 5792,
+                  "fv": 5.5,
+                  "a": 5.9
+                },
+                {
+                  "p": 2194,
+                  "fv": 6.5,
+                  "a": 6.6
+                },
+                {
+                  "p": 2606,
+                  "fv": 7,
+                  "a": 6.8
+                },
+                {
+                  "p": 6684,
+                  "fv": 6,
+                  "a": 5.8
+                },
+                {
+                  "p": 4463,
+                  "fv": 5,
+                  "a": 7.1
+                },
+                {
+                  "p": 608,
+                  "fv": 6,
+                  "al": 2764,
+                  "a": 5
+                },
+                {
+                  "p": 6904,
+                  "fv": 5.5,
+                  "a": 5.6
+                }
+              ],
+              "scoperti": []
+            },
+            "consigliata": {
+              "punti": [
+                {
+                  "p": 5841,
+                  "fv": 6,
+                  "a": 4.6
+                },
+                {
+                  "p": 7181,
+                  "fv": 11,
+                  "a": 6.1
+                },
+                {
+                  "p": 5739,
+                  "fv": 6.5,
+                  "a": 5.9
+                },
+                {
+                  "p": 6821,
+                  "fv": 6,
+                  "a": 5.8
+                },
+                {
+                  "p": 2606,
+                  "fv": 7,
+                  "a": 6.8
+                },
+                {
+                  "p": 2194,
+                  "fv": 6.5,
+                  "a": 6.6
+                },
+                {
+                  "p": 5792,
+                  "fv": 5.5,
+                  "al": 152,
+                  "a": 5.9
+                },
+                {
+                  "p": 5422,
+                  "fv": 9,
+                  "a": 6.1
+                },
+                {
+                  "p": 4463,
+                  "fv": 5,
+                  "a": 7.1
+                },
+                {
+                  "p": 6904,
+                  "fv": 5.5,
+                  "al": 6669,
+                  "a": 5.6
+                },
+                {
+                  "p": 608,
+                  "fv": 6,
+                  "al": 6215,
+                  "a": 5
+                }
+              ],
+              "scoperti": []
+            }
+          },
+          "ideale": 80,
+          "attesoSchierata": 64.53,
+          "attesoConsigliata": 66.6,
+          "inComune": 6
+        },
+        {
+          "squadra": "Cusiana",
+          "schierata": 92,
+          "consigliata": 92,
+          "formazioni": {
+            "schierata": {
+              "punti": [
+                {
+                  "p": 133,
+                  "fv": 5.5,
+                  "a": 5.6
+                },
+                {
+                  "p": 5862,
+                  "fv": 4.5,
+                  "a": 6.2
+                },
+                {
+                  "p": 5555,
+                  "fv": 5.5,
+                  "a": 5.4
+                },
+                {
+                  "p": 2296,
+                  "fv": 6.5,
+                  "a": 4.5
+                },
+                {
+                  "p": 6956,
+                  "fv": 5.5,
+                  "a": 5.4
+                },
+                {
+                  "p": 4911,
+                  "fv": 5.5,
+                  "a": 6.7
+                },
+                {
+                  "p": 4973,
+                  "fv": 6.5,
+                  "a": 6.3
+                },
+                {
+                  "p": 5589,
+                  "fv": 6.5,
+                  "a": 7.1
+                },
+                {
+                  "p": 6752,
+                  "fv": 11.5,
+                  "a": 6.8
+                },
+                {
+                  "p": 7600,
+                  "fv": 13.5,
+                  "a": 6.9
+                },
+                {
+                  "p": 5585,
+                  "fv": 21,
+                  "a": 7.5
+                }
+              ],
+              "scoperti": []
+            },
+            "consigliata": {
+              "punti": [
+                {
+                  "p": 133,
+                  "fv": 5.5,
+                  "a": 5.6
+                },
+                {
+                  "p": 5862,
+                  "fv": 4.5,
+                  "a": 6.2
+                },
+                {
+                  "p": 6047,
+                  "fv": 6,
+                  "a": 5.9
+                },
+                {
+                  "p": 5514,
+                  "fv": 6.5,
+                  "a": 5.5
+                },
+                {
+                  "p": 5589,
+                  "fv": 6.5,
+                  "a": 7.1
+                },
+                {
+                  "p": 4911,
+                  "fv": 5.5,
+                  "a": 6.7
+                },
+                {
+                  "p": 4973,
+                  "fv": 6.5,
+                  "a": 6.3
+                },
+                {
+                  "p": 5844,
+                  "fv": 5,
+                  "a": 6
+                },
+                {
+                  "p": 5585,
+                  "fv": 21,
+                  "a": 7.5
+                },
+                {
+                  "p": 7600,
+                  "fv": 13.5,
+                  "a": 6.9
+                },
+                {
+                  "p": 6752,
+                  "fv": 11.5,
+                  "a": 6.8
+                }
+              ],
+              "scoperti": []
+            }
+          },
+          "ideale": 97,
+          "attesoSchierata": 68.6,
+          "attesoConsigliata": 70.51,
+          "inComune": 8
+        },
+        {
+          "squadra": "SM Frattese",
+          "schierata": 92.5,
+          "consigliata": 93.5,
+          "formazioni": {
+            "schierata": {
+              "punti": [
+                {
+                  "p": 4964,
+                  "fv": 6,
+                  "a": 5.1
+                },
+                {
+                  "p": 6869,
+                  "fv": 10.5,
+                  "a": 6.5
+                },
+                {
+                  "p": 6531,
+                  "fv": 5,
+                  "a": 6.3
+                },
+                {
+                  "p": 2788,
+                  "fv": 6.5,
+                  "a": 6.4
+                },
+                {
+                  "p": 2167,
+                  "fv": 5.5,
+                  "a": 7.5
+                },
+                {
+                  "p": 7556,
+                  "fv": 10,
+                  "a": 7.4
+                },
+                {
+                  "p": 2517,
+                  "fv": 6.5,
+                  "a": 7.1
+                },
+                {
+                  "p": 7436,
+                  "fv": 5.5,
+                  "a": 6.1
+                },
+                {
+                  "p": 6397,
+                  "fv": 10,
+                  "a": 6.9
+                },
+                {
+                  "p": 7071,
+                  "fv": 17,
+                  "a": 6.3
+                },
+                {
+                  "p": 5951,
+                  "fv": 10,
+                  "a": 6.8
+                }
+              ],
+              "scoperti": []
+            },
+            "consigliata": {
+              "punti": [
+                {
+                  "p": 4964,
+                  "fv": 6,
+                  "a": 5.1
+                },
+                {
+                  "p": 5675,
+                  "fv": 6,
+                  "a": 6.7
+                },
+                {
+                  "p": 6869,
+                  "fv": 10.5,
+                  "a": 6.5
+                },
+                {
+                  "p": 2788,
+                  "fv": 6.5,
+                  "a": 6.4
+                },
+                {
+                  "p": 2167,
+                  "fv": 5.5,
+                  "a": 7.5
+                },
+                {
+                  "p": 7556,
+                  "fv": 10,
+                  "a": 7.4
+                },
+                {
+                  "p": 2517,
+                  "fv": 6.5,
+                  "a": 7.1
+                },
+                {
+                  "p": 7436,
+                  "fv": 5.5,
+                  "a": 6.1
+                },
+                {
+                  "p": 6397,
+                  "fv": 10,
+                  "a": 6.9
+                },
+                {
+                  "p": 5951,
+                  "fv": 10,
+                  "a": 6.8
+                },
+                {
+                  "p": 7071,
+                  "fv": 17,
+                  "a": 6.3
+                }
+              ],
+              "scoperti": []
+            }
+          },
+          "ideale": 96.5,
+          "attesoSchierata": 72.26,
+          "attesoConsigliata": 72.66,
+          "inComune": 10
+        }
+      ],
+      "modello": {
+        "resa": {
+          "tutti": {
+            "voti": 141,
+            "erroreMedio": 1.39,
+            "distorsione": 0.24
+          },
+          "P": {
+            "voti": 12,
+            "erroreMedio": 0.78,
+            "distorsione": 0.15
+          },
+          "D": {
+            "voti": 48,
+            "erroreMedio": 0.88,
+            "distorsione": -0.03
+          },
+          "C": {
+            "voti": 49,
+            "erroreMedio": 1.35,
+            "distorsione": -0.01
+          },
+          "A": {
+            "voti": 32,
+            "erroreMedio": 2.46,
+            "distorsione": 1.05
+          }
+        },
+        "gioca": {
+          "giocatori": 202,
+          "brier": 0.131,
+          "attesiInCampo": 131,
+          "inCampo": 141
         }
       }
     }

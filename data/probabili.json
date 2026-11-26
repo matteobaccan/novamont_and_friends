@@ -1,44 +1,36 @@
 {
-  "aggiornato": "2026-11-09T15:49:00.253Z",
+  "aggiornato": "2026-11-26T17:47:34.198Z",
   "fonte": "https://www.fantacalcio.it/probabili-formazioni-serie-a",
   "squadre": 20,
   "prossimoTurno": {
-    "numero": 12,
+    "numero": 13,
     "partite": [
       {
-        "casa": "Como",
-        "fuori": "Cagliari",
+        "casa": "Venezia",
+        "fuori": "Bologna",
         "data": null,
         "giocata": false,
         "golCasa": null,
         "golFuori": null
       },
       {
-        "casa": "Lazio",
-        "fuori": "Lecce",
+        "casa": "Frosinone",
+        "fuori": "Parma",
         "data": null,
         "giocata": false,
         "golCasa": null,
         "golFuori": null
       },
       {
-        "casa": "Parma",
-        "fuori": "Roma",
+        "casa": "Torino",
+        "fuori": "Lazio",
         "data": null,
         "giocata": false,
         "golCasa": null,
         "golFuori": null
       },
       {
-        "casa": "Napoli",
-        "fuori": "Torino",
-        "data": null,
-        "giocata": false,
-        "golCasa": null,
-        "golFuori": null
-      },
-      {
-        "casa": "Sassuolo",
+        "casa": "Inter",
         "fuori": "Genoa",
         "data": null,
         "giocata": false,
@@ -46,31 +38,7 @@
         "golFuori": null
       },
       {
-        "casa": "Milan",
-        "fuori": "Frosinone",
-        "data": null,
-        "giocata": false,
-        "golCasa": null,
-        "golFuori": null
-      },
-      {
-        "casa": "Bologna",
-        "fuori": "Udinese",
-        "data": null,
-        "giocata": false,
-        "golCasa": null,
-        "golFuori": null
-      },
-      {
-        "casa": "Atalanta",
-        "fuori": "Inter",
-        "data": null,
-        "giocata": false,
-        "golCasa": null,
-        "golFuori": null
-      },
-      {
-        "casa": "Monza",
+        "casa": "Udinese",
         "fuori": "Fiorentina",
         "data": null,
         "giocata": false,
@@ -78,8 +46,40 @@
         "golFuori": null
       },
       {
-        "casa": "Juventus",
-        "fuori": "Venezia",
+        "casa": "Sassuolo",
+        "fuori": "Napoli",
+        "data": null,
+        "giocata": false,
+        "golCasa": null,
+        "golFuori": null
+      },
+      {
+        "casa": "Roma",
+        "fuori": "Monza",
+        "data": null,
+        "giocata": false,
+        "golCasa": null,
+        "golFuori": null
+      },
+      {
+        "casa": "Como",
+        "fuori": "Juventus",
+        "data": null,
+        "giocata": false,
+        "golCasa": null,
+        "golFuori": null
+      },
+      {
+        "casa": "Lecce",
+        "fuori": "Atalanta",
+        "data": null,
+        "giocata": false,
+        "golCasa": null,
+        "golFuori": null
+      },
+      {
+        "casa": "Cagliari",
+        "fuori": "Milan",
         "data": null,
         "giocata": false,
         "golCasa": null,
@@ -803,18 +803,7 @@
       "nota": "il difensore operato in estate per il perdurare di un problema all'anca e recuperabile dalla metà di novembre."
     }
   ],
-  "squalificati": [
-    {
-      "pid": 7202,
-      "nome": "Ndiaye",
-      "squadra": "Parma"
-    },
-    {
-      "pid": 7469,
-      "nome": "Bracaglia",
-      "squadra": "Frosinone"
-    }
-  ],
+  "squalificati": [],
   "giocatori": {
     "3": {
       "nome": "Radunovic",
@@ -827,8 +816,8 @@
       "nome": "Sportiello",
       "squadra": "Atalanta",
       "ruolo": "P",
-      "probabilita": 5,
-      "titolare": false
+      "probabilita": 90,
+      "titolare": true
     },
     "22": {
       "nome": "De Roon",
@@ -848,8 +837,8 @@
       "nome": "Zielinski",
       "squadra": "Inter",
       "ruolo": "C",
-      "probabilita": 80,
-      "titolare": true
+      "probabilita": 50,
+      "titolare": false
     },
     "158": {
       "nome": "Lezzerini",
@@ -863,7 +852,7 @@
       "squadra": "Bologna",
       "ruolo": "C",
       "probabilita": 60,
-      "titolare": false
+      "titolare": true
     },
     "219": {
       "nome": "Sommariva",
@@ -876,14 +865,14 @@
       "nome": "Biraghi",
       "squadra": "Torino",
       "ruolo": "D",
-      "probabilita": 15,
+      "probabilita": 10,
       "titolare": false
     },
     "254": {
       "nome": "Dimarco",
       "squadra": "Inter",
       "ruolo": "D",
-      "probabilita": 85,
+      "probabilita": 80,
       "titolare": true
     },
     "256": {
@@ -911,14 +900,14 @@
       "nome": "Dybala",
       "squadra": "Roma",
       "ruolo": "A",
-      "probabilita": 30,
-      "titolare": false
+      "probabilita": 70,
+      "titolare": true
     },
     "333": {
       "nome": "Cataldi",
       "squadra": "Lazio",
       "ruolo": "C",
-      "probabilita": 55,
+      "probabilita": 40,
       "titolare": false
     },
     "418": {
@@ -928,18 +917,18 @@
       "probabilita": 25,
       "titolare": false
     },
-    "526": {
-      "nome": "Duncan",
-      "squadra": "Venezia",
-      "ruolo": "C",
-      "probabilita": 15,
-      "titolare": false
+    "531": {
+      "nome": "Berardi",
+      "squadra": "Sassuolo",
+      "ruolo": "A",
+      "probabilita": 90,
+      "titolare": true
     },
     "536": {
       "nome": "Politano",
       "squadra": "Napoli",
       "ruolo": "C",
-      "probabilita": 80,
+      "probabilita": 60,
       "titolare": true
     },
     "543": {
@@ -953,21 +942,14 @@
       "nome": "Zappacosta",
       "squadra": "Atalanta",
       "ruolo": "D",
-      "probabilita": 80,
+      "probabilita": 60,
       "titolare": true
-    },
-    "572": {
-      "nome": "Meret",
-      "squadra": "Napoli",
-      "ruolo": "P",
-      "probabilita": 30,
-      "titolare": false
     },
     "608": {
       "nome": "Zapata D.",
       "squadra": "Torino",
       "ruolo": "A",
-      "probabilita": 30,
+      "probabilita": 35,
       "titolare": false
     },
     "610": {
@@ -976,6 +958,13 @@
       "ruolo": "P",
       "probabilita": 5,
       "titolare": false
+    },
+    "632": {
+      "nome": "Zaccagni",
+      "squadra": "Lazio",
+      "ruolo": "C",
+      "probabilita": 65,
+      "titolare": true
     },
     "779": {
       "nome": "Cristante",
@@ -988,21 +977,21 @@
       "nome": "Sabelli",
       "squadra": "Genoa",
       "ruolo": "D",
-      "probabilita": 30,
+      "probabilita": 25,
       "titolare": false
     },
     "795": {
       "nome": "El Shaarawy",
       "squadra": "Genoa",
       "ruolo": "C",
-      "probabilita": 70,
+      "probabilita": 55,
       "titolare": true
     },
     "801": {
       "nome": "Gagliardini",
       "squadra": "Cagliari",
       "ruolo": "C",
-      "probabilita": 40,
+      "probabilita": 30,
       "titolare": false
     },
     "1842": {
@@ -1016,7 +1005,7 @@
       "nome": "Kessiè",
       "squadra": "Atalanta",
       "ruolo": "C",
-      "probabilita": 75,
+      "probabilita": 80,
       "titolare": true
     },
     "1852": {
@@ -1024,13 +1013,13 @@
       "squadra": "Napoli",
       "ruolo": "D",
       "probabilita": 55,
-      "titolare": false
+      "titolare": true
     },
     "1870": {
       "nome": "Barella",
       "squadra": "Inter",
       "ruolo": "C",
-      "probabilita": 90,
+      "probabilita": 80,
       "titolare": true
     },
     "1871": {
@@ -1058,15 +1047,15 @@
       "nome": "Mandragora",
       "squadra": "Torino",
       "ruolo": "C",
-      "probabilita": 80,
+      "probabilita": 90,
       "titolare": true
     },
     "2038": {
       "nome": "Pinamonti",
       "squadra": "Lazio",
       "ruolo": "A",
-      "probabilita": 80,
-      "titolare": true
+      "probabilita": 60,
+      "titolare": false
     },
     "2061": {
       "nome": "Simeone",
@@ -1089,13 +1078,6 @@
       "probabilita": 15,
       "titolare": false
     },
-    "2120": {
-      "nome": "Bastoni",
-      "squadra": "Inter",
-      "ruolo": "D",
-      "probabilita": 90,
-      "titolare": true
-    },
     "2127": {
       "nome": "Satalino",
       "squadra": "Sassuolo",
@@ -1114,48 +1096,34 @@
       "nome": "Scamacca",
       "squadra": "Atalanta",
       "ruolo": "A",
-      "probabilita": 55,
+      "probabilita": 50,
       "titolare": false
     },
     "2155": {
       "nome": "Cutrone",
       "squadra": "Monza",
       "ruolo": "A",
-      "probabilita": 60,
+      "probabilita": 50,
       "titolare": false
     },
     "2167": {
       "nome": "Orsolini",
       "squadra": "Bologna",
       "ruolo": "C",
-      "probabilita": 70,
+      "probabilita": 75,
       "titolare": true
     },
     "2169": {
       "nome": "Rodriguez R.",
       "squadra": "Torino",
       "ruolo": "D",
-      "probabilita": 20,
+      "probabilita": 15,
       "titolare": false
     },
     "2170": {
       "nome": "Milinkovic-Savic V.",
       "squadra": "Napoli",
       "ruolo": "P",
-      "probabilita": 70,
-      "titolare": true
-    },
-    "2188": {
-      "nome": "Marusic",
-      "squadra": "Lazio",
-      "ruolo": "D",
-      "probabilita": 40,
-      "titolare": false
-    },
-    "2194": {
-      "nome": "Calhanoglu",
-      "squadra": "Inter",
-      "ruolo": "C",
       "probabilita": 90,
       "titolare": true
     },
@@ -1163,15 +1131,29 @@
       "nome": "Lazzari",
       "squadra": "Lazio",
       "ruolo": "D",
-      "probabilita": 55,
+      "probabilita": 50,
       "titolare": false
+    },
+    "2296": {
+      "nome": "Mancini",
+      "squadra": "Roma",
+      "ruolo": "D",
+      "probabilita": 55,
+      "titolare": true
     },
     "2379": {
       "nome": "Rabiot",
       "squadra": "Milan",
       "ruolo": "C",
-      "probabilita": 90,
+      "probabilita": 80,
       "titolare": true
+    },
+    "2404": {
+      "nome": "Alaba",
+      "squadra": "Udinese",
+      "ruolo": "D",
+      "probabilita": 50,
+      "titolare": false
     },
     "2423": {
       "nome": "Pulisic",
@@ -1184,14 +1166,14 @@
       "nome": "Stones",
       "squadra": "Inter",
       "ruolo": "D",
-      "probabilita": 25,
+      "probabilita": 35,
       "titolare": false
     },
     "2517": {
       "nome": "De Bruyne",
       "squadra": "Napoli",
       "ruolo": "C",
-      "probabilita": 90,
+      "probabilita": 80,
       "titolare": true
     },
     "2521": {
@@ -1219,36 +1201,43 @@
       "nome": "Mkhitaryan",
       "squadra": "Inter",
       "ruolo": "C",
-      "probabilita": 40,
+      "probabilita": 60,
       "titolare": false
     },
     "2606": {
       "nome": "Modric",
       "squadra": "Milan",
       "ruolo": "C",
-      "probabilita": 90,
-      "titolare": true
+      "probabilita": 20,
+      "titolare": false
     },
     "2640": {
       "nome": "Kolasinac",
       "squadra": "Atalanta",
       "ruolo": "D",
-      "probabilita": 90,
+      "probabilita": 80,
       "titolare": true
     },
     "2728": {
       "nome": "Pellegrini Lu.",
       "squadra": "Lazio",
       "ruolo": "D",
-      "probabilita": 15,
+      "probabilita": 30,
       "titolare": false
     },
     "2741": {
       "nome": "Pessina",
       "squadra": "Monza",
       "ruolo": "C",
-      "probabilita": 50,
-      "titolare": false
+      "probabilita": 80,
+      "titolare": true
+    },
+    "2764": {
+      "nome": "Martinez L.",
+      "squadra": "Inter",
+      "ruolo": "A",
+      "probabilita": 80,
+      "titolare": true
     },
     "2765": {
       "nome": "Odgaard",
@@ -1289,14 +1278,14 @@
       "nome": "Boga",
       "squadra": "Juventus",
       "ruolo": "A",
-      "probabilita": 70,
-      "titolare": true
+      "probabilita": 60,
+      "titolare": false
     },
     "2845": {
       "nome": "Contini",
       "squadra": "Napoli",
       "ruolo": "P",
-      "probabilita": 1,
+      "probabilita": 5,
       "titolare": false
     },
     "2848": {
@@ -1310,7 +1299,7 @@
       "nome": "Traorè Hj.",
       "squadra": "Genoa",
       "ruolo": "C",
-      "probabilita": 70,
+      "probabilita": 80,
       "titolare": true
     },
     "2874": {
@@ -1324,64 +1313,71 @@
       "nome": "Diego Carlos",
       "squadra": "Parma",
       "ruolo": "D",
-      "probabilita": 70,
-      "titolare": true
+      "probabilita": 25,
+      "titolare": false
     },
     "4147": {
       "nome": "Caleta-Car",
       "squadra": "Sassuolo",
       "ruolo": "D",
-      "probabilita": 85,
-      "titolare": true
+      "probabilita": 40,
+      "titolare": false
     },
     "4159": {
       "nome": "Akanji",
       "squadra": "Inter",
       "ruolo": "D",
-      "probabilita": 90,
+      "probabilita": 85,
       "titolare": true
     },
     "4177": {
       "nome": "Pavard",
       "squadra": "Inter",
       "ruolo": "D",
-      "probabilita": 40,
+      "probabilita": 55,
       "titolare": false
     },
     "4179": {
       "nome": "Gonzalez N.",
       "squadra": "Juventus",
       "ruolo": "C",
-      "probabilita": 20,
+      "probabilita": 25,
+      "titolare": false
+    },
+    "4210": {
+      "nome": "Mina",
+      "squadra": "Cagliari",
+      "ruolo": "D",
+      "probabilita": 40,
       "titolare": false
     },
     "4220": {
       "nome": "Zambo Anguissa",
       "squadra": "Napoli",
       "ruolo": "C",
-      "probabilita": 75,
+      "probabilita": 85,
       "titolare": true
     },
     "4236": {
       "nome": "Muric",
       "squadra": "Sassuolo",
       "ruolo": "P",
-      "probabilita": 70,
+      "probabilita": 90,
       "titolare": true
     },
     "4260": {
       "nome": "Winks",
       "squadra": "Cagliari",
       "ruolo": "C",
-      "probabilita": 25,
+      "probabilita": 50,
       "titolare": false
     },
     "4263": {
       "nome": "Kabasele",
       "squadra": "Udinese",
       "ruolo": "D",
-      "probabilita": 40,
-      "titolare": false
+      "probabilita": 55,
+      "titolare": true
     },
     "4312": {
       "nome": "Maignan",
@@ -1391,10 +1387,10 @@
       "titolare": true
     },
     "4317": {
-      "nome": "N'Dicka",
+      "nome": "Ndicka",
       "squadra": "Roma",
       "ruolo": "D",
-      "probabilita": 85,
+      "probabilita": 90,
       "titolare": true
     },
     "4349": {
@@ -1408,7 +1404,7 @@
       "nome": "Piccoli",
       "squadra": "Bologna",
       "ruolo": "A",
-      "probabilita": 70,
+      "probabilita": 55,
       "titolare": true
     },
     "4360": {
@@ -1418,11 +1414,18 @@
       "probabilita": 90,
       "titolare": true
     },
+    "4364": {
+      "nome": "Gaetano",
+      "squadra": "Atalanta",
+      "ruolo": "C",
+      "probabilita": 50,
+      "titolare": false
+    },
     "4371": {
       "nome": "Raspadori",
       "squadra": "Atalanta",
       "ruolo": "A",
-      "probabilita": 20,
+      "probabilita": 60,
       "titolare": false
     },
     "4374": {
@@ -1432,32 +1435,32 @@
       "probabilita": 80,
       "titolare": true
     },
+    "4375": {
+      "nome": "Terzic",
+      "squadra": "Frosinone",
+      "ruolo": "D",
+      "probabilita": 35,
+      "titolare": false
+    },
     "4378": {
       "nome": "Ranieri L.",
       "squadra": "Fiorentina",
       "ruolo": "D",
-      "probabilita": 40,
-      "titolare": false
+      "probabilita": 85,
+      "titolare": true
     },
     "4387": {
       "nome": "Adorante",
       "squadra": "Venezia",
       "ruolo": "A",
-      "probabilita": 30,
+      "probabilita": 15,
       "titolare": false
     },
     "4409": {
       "nome": "Rrahmani",
       "squadra": "Napoli",
       "ruolo": "D",
-      "probabilita": 90,
-      "titolare": true
-    },
-    "4431": {
-      "nome": "Carnesecchi",
-      "squadra": "Atalanta",
-      "ruolo": "P",
-      "probabilita": 90,
+      "probabilita": 80,
       "titolare": true
     },
     "4433": {
@@ -1471,14 +1474,14 @@
       "nome": "Cambiaghi",
       "squadra": "Bologna",
       "ruolo": "C",
-      "probabilita": 80,
+      "probabilita": 90,
       "titolare": true
     },
     "4459": {
       "nome": "Rovella",
       "squadra": "Lazio",
       "ruolo": "C",
-      "probabilita": 40,
+      "probabilita": 35,
       "titolare": false
     },
     "4463": {
@@ -1492,7 +1495,7 @@
       "nome": "Fagioli",
       "squadra": "Fiorentina",
       "ruolo": "C",
-      "probabilita": 70,
+      "probabilita": 60,
       "titolare": true
     },
     "4468": {
@@ -1513,8 +1516,8 @@
       "nome": "Thiam",
       "squadra": "Monza",
       "ruolo": "P",
-      "probabilita": 5,
-      "titolare": false
+      "probabilita": 60,
+      "titolare": true
     },
     "4502": {
       "nome": "Gallo",
@@ -1527,71 +1530,71 @@
       "nome": "Celik",
       "squadra": "Juventus",
       "ruolo": "D",
-      "probabilita": 80,
+      "probabilita": 90,
       "titolare": true
     },
     "4705": {
       "nome": "Balerdi",
       "squadra": "Roma",
       "ruolo": "D",
-      "probabilita": 70,
-      "titolare": true
+      "probabilita": 35,
+      "titolare": false
+    },
+    "4751": {
+      "nome": "Tomori",
+      "squadra": "Milan",
+      "ruolo": "D",
+      "probabilita": 55,
+      "titolare": false
     },
     "4777": {
       "nome": "McTominay",
       "squadra": "Napoli",
       "ruolo": "C",
-      "probabilita": 90,
+      "probabilita": 65,
       "titolare": true
     },
     "4807": {
       "nome": "Hermoso",
       "squadra": "Roma",
       "ruolo": "D",
-      "probabilita": 85,
+      "probabilita": 75,
       "titolare": true
     },
     "4817": {
       "nome": "Pedraza",
       "squadra": "Lazio",
       "ruolo": "D",
-      "probabilita": 75,
+      "probabilita": 90,
       "titolare": true
-    },
-    "4845": {
-      "nome": "Correia T.",
-      "squadra": "Venezia",
-      "ruolo": "D",
-      "probabilita": 40,
-      "titolare": false
     },
     "4867": {
       "nome": "Turati",
       "squadra": "Sassuolo",
       "ruolo": "P",
-      "probabilita": 30,
+      "probabilita": 5,
       "titolare": false
     },
     "4870": {
       "nome": "Adopo",
       "squadra": "Cagliari",
       "ruolo": "C",
-      "probabilita": 90,
+      "probabilita": 75,
       "titolare": true
     },
     "4871": {
       "nome": "Thuram",
       "squadra": "Inter",
       "ruolo": "A",
-      "probabilita": 90,
+      "probabilita": 65,
       "titolare": true
     },
     "4887": {
       "nome": "Bellanova",
       "squadra": "Atalanta",
       "ruolo": "D",
-      "probabilita": 20,
-      "titolare": false
+      "probabilita": 80,
+      "titolare": true
     },
     "4896": {
       "nome": "Maldini",
@@ -1607,19 +1610,12 @@
       "probabilita": 90,
       "titolare": true
     },
-    "4923": {
-      "nome": "Colombo",
-      "squadra": "Genoa",
-      "ruolo": "A",
-      "probabilita": 55,
-      "titolare": false
-    },
     "4925": {
       "nome": "Carboni A.",
       "squadra": "Monza",
       "ruolo": "D",
-      "probabilita": 60,
-      "titolare": false
+      "probabilita": 55,
+      "titolare": true
     },
     "4930": {
       "nome": "Ghion",
@@ -1639,7 +1635,7 @@
       "nome": "Monterisi",
       "squadra": "Frosinone",
       "ruolo": "D",
-      "probabilita": 70,
+      "probabilita": 55,
       "titolare": true
     },
     "4957": {
@@ -1674,56 +1670,49 @@
       "nome": "Vojvoda",
       "squadra": "Udinese",
       "ruolo": "D",
-      "probabilita": 85,
-      "titolare": true
+      "probabilita": 60,
+      "titolare": false
     },
     "4998": {
       "nome": "Molina N.",
       "squadra": "Roma",
       "ruolo": "D",
-      "probabilita": 75,
-      "titolare": true
-    },
-    "5010": {
-      "nome": "Ismajli",
-      "squadra": "Torino",
-      "ruolo": "D",
-      "probabilita": 85,
-      "titolare": true
+      "probabilita": 60,
+      "titolare": false
     },
     "5022": {
       "nome": "Pavlovic",
       "squadra": "Milan",
       "ruolo": "D",
-      "probabilita": 70,
+      "probabilita": 55,
       "titolare": true
     },
     "5029": {
       "nome": "Geubbels",
       "squadra": "Lecce",
       "ruolo": "A",
-      "probabilita": 60,
-      "titolare": false
+      "probabilita": 90,
+      "titolare": true
     },
     "5036": {
       "nome": "Caqueret",
       "squadra": "Como",
       "ruolo": "C",
-      "probabilita": 60,
+      "probabilita": 20,
       "titolare": false
     },
     "5116": {
       "nome": "Martinez Jo.",
       "squadra": "Inter",
       "ruolo": "P",
-      "probabilita": 80,
+      "probabilita": 75,
       "titolare": true
     },
     "5119": {
       "nome": "Samardzic",
       "squadra": "Atalanta",
       "ruolo": "C",
-      "probabilita": 55,
+      "probabilita": 40,
       "titolare": false
     },
     "5131": {
@@ -1738,20 +1727,20 @@
       "squadra": "Inter",
       "ruolo": "C",
       "probabilita": 55,
-      "titolare": false
+      "titolare": true
     },
     "5273": {
       "nome": "Estupinan",
       "squadra": "Milan",
       "ruolo": "D",
-      "probabilita": 55,
+      "probabilita": 60,
       "titolare": false
     },
     "5295": {
       "nome": "Musah",
       "squadra": "Milan",
       "ruolo": "C",
-      "probabilita": 80,
+      "probabilita": 90,
       "titolare": true
     },
     "5298": {
@@ -1761,25 +1750,39 @@
       "probabilita": 90,
       "titolare": true
     },
+    "5301": {
+      "nome": "Luis Henrique",
+      "squadra": "Inter",
+      "ruolo": "C",
+      "probabilita": 35,
+      "titolare": false
+    },
     "5319": {
       "nome": "Sohm",
       "squadra": "Venezia",
       "ruolo": "C",
-      "probabilita": 85,
+      "probabilita": 80,
+      "titolare": true
+    },
+    "5336": {
+      "nome": "Nzola",
+      "squadra": "Cagliari",
+      "ruolo": "A",
+      "probabilita": 55,
       "titolare": true
     },
     "5365": {
       "nome": "Dragusin",
       "squadra": "Fiorentina",
       "ruolo": "D",
-      "probabilita": 90,
+      "probabilita": 80,
       "titolare": true
     },
     "5399": {
       "nome": "Antov",
       "squadra": "Monza",
       "ruolo": "D",
-      "probabilita": 30,
+      "probabilita": 20,
       "titolare": false
     },
     "5422": {
@@ -1787,7 +1790,7 @@
       "squadra": "Atalanta",
       "ruolo": "C",
       "probabilita": 60,
-      "titolare": false
+      "titolare": true
     },
     "5424": {
       "nome": "Amey",
@@ -1814,21 +1817,21 @@
       "nome": "Ciervo",
       "squadra": "Cagliari",
       "ruolo": "C",
-      "probabilita": 30,
+      "probabilita": 20,
       "titolare": false
     },
     "5481": {
       "nome": "Mazzocchi",
       "squadra": "Venezia",
       "ruolo": "D",
-      "probabilita": 85,
+      "probabilita": 55,
       "titolare": true
     },
     "5498": {
       "nome": "Casale",
       "squadra": "Bologna",
       "ruolo": "D",
-      "probabilita": 90,
+      "probabilita": 80,
       "titolare": true
     },
     "5500": {
@@ -1842,15 +1845,15 @@
       "nome": "Coulibaly L.",
       "squadra": "Lecce",
       "ruolo": "C",
-      "probabilita": 85,
+      "probabilita": 90,
       "titolare": true
     },
     "5507": {
       "nome": "Busio",
       "squadra": "Venezia",
       "ruolo": "C",
-      "probabilita": 55,
-      "titolare": false
+      "probabilita": 60,
+      "titolare": true
     },
     "5514": {
       "nome": "Vasquez",
@@ -1863,15 +1866,22 @@
       "nome": "Cambiaso",
       "squadra": "Juventus",
       "ruolo": "D",
-      "probabilita": 20,
+      "probabilita": 55,
       "titolare": false
     },
     "5526": {
       "nome": "Scalvini",
       "squadra": "Atalanta",
       "ruolo": "D",
-      "probabilita": 90,
+      "probabilita": 85,
       "titolare": true
+    },
+    "5527": {
+      "nome": "Zanoli",
+      "squadra": "Udinese",
+      "ruolo": "D",
+      "probabilita": 40,
+      "titolare": false
     },
     "5555": {
       "nome": "Kamara H.",
@@ -1898,29 +1908,22 @@
       "nome": "Konè M.",
       "squadra": "Roma",
       "ruolo": "C",
-      "probabilita": 85,
-      "titolare": true
-    },
-    "5637": {
-      "nome": "Davis K.",
-      "squadra": "Udinese",
-      "ruolo": "A",
-      "probabilita": 90,
+      "probabilita": 60,
       "titolare": true
     },
     "5641": {
       "nome": "Chalobah T.",
       "squadra": "Como",
       "ruolo": "D",
-      "probabilita": 20,
-      "titolare": false
+      "probabilita": 60,
+      "titolare": true
     },
     "5674": {
       "nome": "Basic",
       "squadra": "Venezia",
       "ruolo": "C",
-      "probabilita": 80,
-      "titolare": true
+      "probabilita": 60,
+      "titolare": false
     },
     "5675": {
       "nome": "Theate",
@@ -1947,7 +1950,7 @@
       "nome": "Vlasic",
       "squadra": "Torino",
       "ruolo": "C",
-      "probabilita": 90,
+      "probabilita": 70,
       "titolare": true
     },
     "5694": {
@@ -1975,7 +1978,7 @@
       "nome": "Soulè",
       "squadra": "Roma",
       "ruolo": "A",
-      "probabilita": 90,
+      "probabilita": 80,
       "titolare": true
     },
     "5739": {
@@ -1985,25 +1988,32 @@
       "probabilita": 90,
       "titolare": true
     },
+    "5742": {
+      "nome": "Drameh",
+      "squadra": "Genoa",
+      "ruolo": "D",
+      "probabilita": 15,
+      "titolare": false
+    },
     "5750": {
       "nome": "Ostigard",
       "squadra": "Genoa",
       "ruolo": "D",
-      "probabilita": 90,
+      "probabilita": 70,
       "titolare": true
     },
     "5751": {
       "nome": "Patterson",
       "squadra": "Torino",
       "ruolo": "D",
-      "probabilita": 40,
+      "probabilita": 35,
       "titolare": false
     },
     "5757": {
       "nome": "Cittadini",
       "squadra": "Frosinone",
       "ruolo": "D",
-      "probabilita": 60,
+      "probabilita": 55,
       "titolare": false
     },
     "5761": {
@@ -2011,13 +2021,13 @@
       "squadra": "Juventus",
       "ruolo": "C",
       "probabilita": 55,
-      "titolare": false
+      "titolare": true
     },
     "5791": {
       "nome": "Frendrup",
       "squadra": "Genoa",
       "ruolo": "C",
-      "probabilita": 70,
+      "probabilita": 55,
       "titolare": true
     },
     "5792": {
@@ -2027,37 +2037,44 @@
       "probabilita": 90,
       "titolare": true
     },
+    "5800": {
+      "nome": "Gudmundsson A.",
+      "squadra": "Lazio",
+      "ruolo": "C",
+      "probabilita": 55,
+      "titolare": false
+    },
     "5812": {
       "nome": "Terracciano F.",
       "squadra": "Milan",
       "ruolo": "D",
-      "probabilita": 35,
-      "titolare": false
-    },
-    "5820": {
-      "nome": "Bertola",
-      "squadra": "Udinese",
-      "ruolo": "D",
-      "probabilita": 40,
+      "probabilita": 30,
       "titolare": false
     },
     "5823": {
       "nome": "Baldanzi",
       "squadra": "Genoa",
       "ruolo": "C",
-      "probabilita": 50,
+      "probabilita": 60,
       "titolare": false
     },
     "5831": {
       "nome": "Gatti",
       "squadra": "Juventus",
       "ruolo": "D",
-      "probabilita": 55,
+      "probabilita": 50,
       "titolare": false
     },
     "5833": {
       "nome": "Gila",
       "squadra": "Milan",
+      "ruolo": "D",
+      "probabilita": 65,
+      "titolare": true
+    },
+    "5838": {
+      "nome": "Birindelli",
+      "squadra": "Monza",
       "ruolo": "D",
       "probabilita": 90,
       "titolare": true
@@ -2066,36 +2083,36 @@
       "nome": "Olivera",
       "squadra": "Napoli",
       "ruolo": "D",
-      "probabilita": 90,
-      "titolare": true
+      "probabilita": 60,
+      "titolare": false
     },
     "5841": {
       "nome": "Svilar",
       "squadra": "Roma",
       "ruolo": "P",
-      "probabilita": 30,
-      "titolare": false
+      "probabilita": 90,
+      "titolare": true
     },
     "5844": {
       "nome": "Thorstvedt",
       "squadra": "Sassuolo",
       "ruolo": "C",
-      "probabilita": 85,
+      "probabilita": 80,
       "titolare": true
     },
     "5850": {
       "nome": "Lovric",
       "squadra": "Udinese",
       "ruolo": "C",
-      "probabilita": 40,
-      "titolare": false
+      "probabilita": 55,
+      "titolare": true
     },
     "5851": {
       "nome": "Doig",
       "squadra": "Sassuolo",
       "ruolo": "D",
-      "probabilita": 85,
-      "titolare": true
+      "probabilita": 60,
+      "titolare": false
     },
     "5858": {
       "nome": "Ferguson",
@@ -2115,7 +2132,7 @@
       "nome": "Helgason",
       "squadra": "Venezia",
       "ruolo": "C",
-      "probabilita": 60,
+      "probabilita": 40,
       "titolare": false
     },
     "5877": {
@@ -2123,27 +2140,27 @@
       "squadra": "Inter",
       "ruolo": "D",
       "probabilita": 60,
-      "titolare": false
+      "titolare": true
     },
     "5878": {
       "nome": "Colpani",
       "squadra": "Monza",
       "ruolo": "C",
-      "probabilita": 50,
+      "probabilita": 35,
       "titolare": false
     },
     "5880": {
       "nome": "Ciurria",
       "squadra": "Monza",
       "ruolo": "C",
-      "probabilita": 20,
+      "probabilita": 15,
       "titolare": false
     },
     "5882": {
       "nome": "Mota",
       "squadra": "Monza",
       "ruolo": "A",
-      "probabilita": 70,
+      "probabilita": 60,
       "titolare": true
     },
     "5885": {
@@ -2157,21 +2174,21 @@
       "nome": "Casadei",
       "squadra": "Torino",
       "ruolo": "C",
-      "probabilita": 50,
+      "probabilita": 55,
       "titolare": false
     },
     "5918": {
       "nome": "Sulemana K.",
       "squadra": "Atalanta",
       "ruolo": "A",
-      "probabilita": 40,
+      "probabilita": 35,
       "titolare": false
     },
     "5946": {
       "nome": "Sow",
       "squadra": "Genoa",
       "ruolo": "C",
-      "probabilita": 50,
+      "probabilita": 40,
       "titolare": false
     },
     "5951": {
@@ -2185,14 +2202,14 @@
       "nome": "Spence",
       "squadra": "Inter",
       "ruolo": "D",
-      "probabilita": 80,
-      "titolare": true
+      "probabilita": 60,
+      "titolare": false
     },
     "5994": {
       "nome": "Ebosse",
       "squadra": "Udinese",
       "ruolo": "D",
-      "probabilita": 30,
+      "probabilita": 25,
       "titolare": false
     },
     "5995": {
@@ -2206,21 +2223,28 @@
       "nome": "Zerbin",
       "squadra": "Frosinone",
       "ruolo": "C",
-      "probabilita": 55,
+      "probabilita": 60,
       "titolare": false
     },
     "6005": {
       "nome": "Ilkhan",
       "squadra": "Torino",
       "ruolo": "C",
-      "probabilita": 60,
+      "probabilita": 50,
       "titolare": false
     },
     "6010": {
       "nome": "Fazzini",
       "squadra": "Cagliari",
       "ruolo": "C",
-      "probabilita": 60,
+      "probabilita": 55,
+      "titolare": true
+    },
+    "6015": {
+      "nome": "Berisha M.",
+      "squadra": "Lecce",
+      "ruolo": "C",
+      "probabilita": 20,
       "titolare": false
     },
     "6020": {
@@ -2234,7 +2258,7 @@
       "nome": "Abankwah",
       "squadra": "Udinese",
       "ruolo": "D",
-      "probabilita": 70,
+      "probabilita": 80,
       "titolare": true
     },
     "6024": {
@@ -2248,28 +2272,28 @@
       "nome": "Cabal",
       "squadra": "Juventus",
       "ruolo": "D",
-      "probabilita": 75,
+      "probabilita": 80,
       "titolare": true
     },
     "6042": {
       "nome": "Lucumì",
       "squadra": "Juventus",
       "ruolo": "D",
-      "probabilita": 75,
+      "probabilita": 90,
       "titolare": true
     },
     "6047": {
       "nome": "Ehizibue",
       "squadra": "Genoa",
       "ruolo": "D",
-      "probabilita": 80,
+      "probabilita": 85,
       "titolare": true
     },
     "6052": {
       "nome": "Hojlund",
       "squadra": "Napoli",
       "ruolo": "A",
-      "probabilita": 90,
+      "probabilita": 80,
       "titolare": true
     },
     "6054": {
@@ -2286,32 +2310,18 @@
       "probabilita": 90,
       "titolare": true
     },
-    "6125": {
-      "nome": "Vasquez D.",
-      "squadra": "Roma",
-      "ruolo": "P",
-      "probabilita": 70,
-      "titolare": true
-    },
-    "6145": {
-      "nome": "Ngonge",
-      "squadra": "Monza",
-      "ruolo": "A",
-      "probabilita": 55,
-      "titolare": false
-    },
     "6149": {
       "nome": "Carboni F.",
       "squadra": "Parma",
       "ruolo": "D",
-      "probabilita": 40,
+      "probabilita": 60,
       "titolare": false
     },
     "6151": {
       "nome": "Perrone",
       "squadra": "Como",
       "ruolo": "C",
-      "probabilita": 80,
+      "probabilita": 85,
       "titolare": true
     },
     "6164": {
@@ -2326,7 +2336,7 @@
       "squadra": "Torino",
       "ruolo": "C",
       "probabilita": 55,
-      "titolare": false
+      "titolare": true
     },
     "6190": {
       "nome": "Pisilli",
@@ -2346,7 +2356,7 @@
       "nome": "Beukema",
       "squadra": "Napoli",
       "ruolo": "D",
-      "probabilita": 80,
+      "probabilita": 60,
       "titolare": true
     },
     "6204": {
@@ -2360,14 +2370,14 @@
       "nome": "Fabbian",
       "squadra": "Parma",
       "ruolo": "C",
-      "probabilita": 85,
+      "probabilita": 75,
       "titolare": true
     },
     "6207": {
       "nome": "Almqvist",
       "squadra": "Parma",
       "ruolo": "C",
-      "probabilita": 55,
+      "probabilita": 50,
       "titolare": false
     },
     "6212": {
@@ -2381,35 +2391,28 @@
       "nome": "Lucca",
       "squadra": "Napoli",
       "ruolo": "A",
-      "probabilita": 60,
+      "probabilita": 55,
       "titolare": false
     },
     "6217": {
       "nome": "Bisseck",
       "squadra": "Inter",
       "ruolo": "D",
-      "probabilita": 80,
+      "probabilita": 85,
       "titolare": true
     },
     "6218": {
       "nome": "Oristanio",
       "squadra": "Torino",
       "ruolo": "C",
-      "probabilita": 40,
-      "titolare": false
-    },
-    "6225": {
-      "nome": "El Azzouzi O.",
-      "squadra": "Bologna",
-      "ruolo": "C",
-      "probabilita": 40,
+      "probabilita": 35,
       "titolare": false
     },
     "6229": {
       "nome": "Tourè E.",
       "squadra": "Parma",
       "ruolo": "A",
-      "probabilita": 85,
+      "probabilita": 80,
       "titolare": true
     },
     "6230": {
@@ -2423,14 +2426,14 @@
       "nome": "Oyono A.",
       "squadra": "Frosinone",
       "ruolo": "D",
-      "probabilita": 90,
+      "probabilita": 80,
       "titolare": true
     },
     "6246": {
       "nome": "Lipani",
       "squadra": "Sassuolo",
       "ruolo": "C",
-      "probabilita": 50,
+      "probabilita": 40,
       "titolare": false
     },
     "6248": {
@@ -2445,13 +2448,13 @@
       "squadra": "Inter",
       "ruolo": "C",
       "probabilita": 55,
-      "titolare": false
+      "titolare": true
     },
     "6294": {
       "nome": "Ndour",
       "squadra": "Fiorentina",
       "ruolo": "C",
-      "probabilita": 90,
+      "probabilita": 85,
       "titolare": true
     },
     "6319": {
@@ -2465,21 +2468,21 @@
       "nome": "Doekhi",
       "squadra": "Lazio",
       "ruolo": "D",
-      "probabilita": 50,
-      "titolare": false
+      "probabilita": 60,
+      "titolare": true
     },
     "6344": {
       "nome": "Sanchez Ro.",
       "squadra": "Como",
       "ruolo": "P",
-      "probabilita": 30,
+      "probabilita": 5,
       "titolare": false
     },
     "6372": {
       "nome": "Moreira",
       "squadra": "Milan",
       "ruolo": "C",
-      "probabilita": 90,
+      "probabilita": 80,
       "titolare": true
     },
     "6397": {
@@ -2510,13 +2513,6 @@
       "probabilita": 1,
       "titolare": false
     },
-    "6410": {
-      "nome": "Kaba",
-      "squadra": "Lecce",
-      "ruolo": "C",
-      "probabilita": 60,
-      "titolare": false
-    },
     "6415": {
       "nome": "Palmisani",
       "squadra": "Frosinone",
@@ -2545,6 +2541,13 @@
       "probabilita": 90,
       "titolare": true
     },
+    "6485": {
+      "nome": "Kristensen T.",
+      "squadra": "Atalanta",
+      "ruolo": "D",
+      "probabilita": 35,
+      "titolare": false
+    },
     "6495": {
       "nome": "Comuzzo",
       "squadra": "Torino",
@@ -2556,14 +2559,14 @@
       "nome": "Bartesaghi",
       "squadra": "Milan",
       "ruolo": "D",
-      "probabilita": 60,
+      "probabilita": 50,
       "titolare": false
     },
     "6503": {
       "nome": "Stankovic A.",
       "squadra": "Inter",
       "ruolo": "C",
-      "probabilita": 30,
+      "probabilita": 50,
       "titolare": false
     },
     "6506": {
@@ -2577,7 +2580,7 @@
       "nome": "Camarda",
       "squadra": "Milan",
       "ruolo": "A",
-      "probabilita": 35,
+      "probabilita": 20,
       "titolare": false
     },
     "6530": {
@@ -2591,7 +2594,7 @@
       "nome": "Jimenez A.",
       "squadra": "Fiorentina",
       "ruolo": "D",
-      "probabilita": 90,
+      "probabilita": 85,
       "titolare": true
     },
     "6534": {
@@ -2605,7 +2608,7 @@
       "nome": "Goglichidze",
       "squadra": "Monza",
       "ruolo": "D",
-      "probabilita": 85,
+      "probabilita": 90,
       "titolare": true
     },
     "6556": {
@@ -2626,29 +2629,22 @@
       "nome": "Castro S.",
       "squadra": "Roma",
       "ruolo": "A",
-      "probabilita": 60,
+      "probabilita": 55,
       "titolare": false
     },
     "6592": {
       "nome": "Forson O.",
       "squadra": "Monza",
       "ruolo": "C",
-      "probabilita": 30,
+      "probabilita": 25,
       "titolare": false
     },
     "6593": {
       "nome": "Akinsanmiro",
       "squadra": "Monza",
       "ruolo": "C",
-      "probabilita": 80,
+      "probabilita": 90,
       "titolare": true
-    },
-    "6601": {
-      "nome": "Kambwala",
-      "squadra": "Como",
-      "ruolo": "D",
-      "probabilita": 35,
-      "titolare": false
     },
     "6618": {
       "nome": "Cissè A.",
@@ -2668,14 +2664,14 @@
       "nome": "Ghilardi",
       "squadra": "Roma",
       "ruolo": "D",
-      "probabilita": 55,
+      "probabilita": 40,
       "titolare": false
     },
     "6632": {
       "nome": "Gaspar K.",
       "squadra": "Lecce",
       "ruolo": "D",
-      "probabilita": 75,
+      "probabilita": 55,
       "titolare": true
     },
     "6638": {
@@ -2696,7 +2692,7 @@
       "nome": "Adams C.",
       "squadra": "Torino",
       "ruolo": "A",
-      "probabilita": 80,
+      "probabilita": 85,
       "titolare": true
     },
     "6650": {
@@ -2710,8 +2706,8 @@
       "nome": "Lucchesi",
       "squadra": "Monza",
       "ruolo": "D",
-      "probabilita": 90,
-      "titolare": true
+      "probabilita": 50,
+      "titolare": false
     },
     "6660": {
       "nome": "Marcandalli",
@@ -2734,11 +2730,18 @@
       "probabilita": 90,
       "titolare": true
     },
-    "6669": {
-      "nome": "Bonny",
-      "squadra": "Inter",
-      "ruolo": "A",
-      "probabilita": 60,
+    "6666": {
+      "nome": "Bernabè",
+      "squadra": "Parma",
+      "ruolo": "C",
+      "probabilita": 55,
+      "titolare": true
+    },
+    "6671": {
+      "nome": "Grandi",
+      "squadra": "Venezia",
+      "ruolo": "P",
+      "probabilita": 1,
       "titolare": false
     },
     "6672": {
@@ -2752,21 +2755,14 @@
       "nome": "Dovbyk",
       "squadra": "Bologna",
       "ruolo": "A",
-      "probabilita": 50,
+      "probabilita": 40,
       "titolare": false
-    },
-    "6677": {
-      "nome": "Adzic",
-      "squadra": "Sassuolo",
-      "ruolo": "C",
-      "probabilita": 70,
-      "titolare": true
     },
     "6678": {
       "nome": "Liberali",
       "squadra": "Como",
       "ruolo": "C",
-      "probabilita": 70,
+      "probabilita": 55,
       "titolare": true
     },
     "6680": {
@@ -2780,7 +2776,7 @@
       "nome": "Sagrado",
       "squadra": "Venezia",
       "ruolo": "D",
-      "probabilita": 40,
+      "probabilita": 55,
       "titolare": false
     },
     "6684": {
@@ -2794,21 +2790,21 @@
       "nome": "Couto",
       "squadra": "Como",
       "ruolo": "D",
-      "probabilita": 90,
+      "probabilita": 80,
       "titolare": true
     },
     "6752": {
       "nome": "Woltemade",
       "squadra": "Juventus",
       "ruolo": "A",
-      "probabilita": 90,
+      "probabilita": 80,
       "titolare": true
     },
     "6766": {
       "nome": "Kelly L.",
       "squadra": "Juventus",
       "ruolo": "D",
-      "probabilita": 35,
+      "probabilita": 40,
       "titolare": false
     },
     "6783": {
@@ -2822,7 +2818,7 @@
       "nome": "Marianucci",
       "squadra": "Napoli",
       "ruolo": "D",
-      "probabilita": 35,
+      "probabilita": 30,
       "titolare": false
     },
     "6813": {
@@ -2830,6 +2826,13 @@
       "squadra": "Milan",
       "ruolo": "P",
       "probabilita": 5,
+      "titolare": false
+    },
+    "6815": {
+      "nome": "Fadera",
+      "squadra": "Cagliari",
+      "ruolo": "C",
+      "probabilita": 60,
       "titolare": false
     },
     "6821": {
@@ -2843,7 +2846,7 @@
       "nome": "Ekhator",
       "squadra": "Juventus",
       "ruolo": "A",
-      "probabilita": 50,
+      "probabilita": 40,
       "titolare": false
     },
     "6826": {
@@ -2857,35 +2860,35 @@
       "nome": "Njie",
       "squadra": "Fiorentina",
       "ruolo": "C",
-      "probabilita": 90,
+      "probabilita": 55,
       "titolare": true
     },
     "6831": {
       "nome": "Neres",
       "squadra": "Napoli",
       "ruolo": "A",
-      "probabilita": 55,
+      "probabilita": 35,
       "titolare": false
     },
     "6833": {
       "nome": "Mbangula",
       "squadra": "Bologna",
       "ruolo": "C",
-      "probabilita": 70,
-      "titolare": true
+      "probabilita": 55,
+      "titolare": false
     },
     "6844": {
       "nome": "Rowe",
       "squadra": "Atalanta",
       "ruolo": "C",
-      "probabilita": 75,
-      "titolare": true
+      "probabilita": 60,
+      "titolare": false
     },
     "6867": {
       "nome": "Valle",
       "squadra": "Como",
       "ruolo": "D",
-      "probabilita": 70,
+      "probabilita": 55,
       "titolare": true
     },
     "6869": {
@@ -2913,43 +2916,43 @@
       "nome": "Conceicao",
       "squadra": "Juventus",
       "ruolo": "C",
-      "probabilita": 30,
+      "probabilita": 60,
       "titolare": false
     },
     "6890": {
       "nome": "Moreno M.",
       "squadra": "Venezia",
       "ruolo": "D",
-      "probabilita": 80,
+      "probabilita": 70,
       "titolare": true
     },
     "6892": {
       "nome": "Schingtienne",
       "squadra": "Venezia",
       "ruolo": "D",
-      "probabilita": 50,
+      "probabilita": 40,
       "titolare": false
     },
     "6893": {
       "nome": "Kempf",
       "squadra": "Como",
       "ruolo": "D",
-      "probabilita": 80,
-      "titolare": true
+      "probabilita": 55,
+      "titolare": false
     },
     "6895": {
       "nome": "Dominguez B.",
       "squadra": "Sassuolo",
       "ruolo": "C",
-      "probabilita": 70,
-      "titolare": true
+      "probabilita": 55,
+      "titolare": false
     },
     "6896": {
       "nome": "Van Der Brempt",
       "squadra": "Sassuolo",
       "ruolo": "D",
       "probabilita": 60,
-      "titolare": false
+      "titolare": true
     },
     "6898": {
       "nome": "Keita M.",
@@ -2962,35 +2965,35 @@
       "nome": "Hasa",
       "squadra": "Frosinone",
       "ruolo": "C",
-      "probabilita": 40,
+      "probabilita": 55,
       "titolare": false
     },
     "6904": {
       "nome": "Yeboah J.",
       "squadra": "Venezia",
       "ruolo": "A",
-      "probabilita": 85,
+      "probabilita": 60,
       "titolare": true
     },
     "6908": {
       "nome": "Atta",
       "squadra": "Fiorentina",
       "ruolo": "C",
-      "probabilita": 25,
+      "probabilita": 55,
       "titolare": false
     },
     "6917": {
       "nome": "Masini",
       "squadra": "Frosinone",
       "ruolo": "C",
-      "probabilita": 75,
+      "probabilita": 90,
       "titolare": true
     },
     "6925": {
       "nome": "Palma",
       "squadra": "Udinese",
       "ruolo": "D",
-      "probabilita": 80,
+      "probabilita": 90,
       "titolare": true
     },
     "6956": {
@@ -3004,14 +3007,14 @@
       "nome": "Butez",
       "squadra": "Como",
       "ruolo": "P",
-      "probabilita": 70,
+      "probabilita": 80,
       "titolare": true
     },
     "6967": {
       "nome": "Diao",
       "squadra": "Como",
       "ruolo": "A",
-      "probabilita": 25,
+      "probabilita": 35,
       "titolare": false
     },
     "6977": {
@@ -3025,15 +3028,15 @@
       "nome": "Venturino",
       "squadra": "Genoa",
       "ruolo": "C",
-      "probabilita": 15,
+      "probabilita": 25,
       "titolare": false
     },
     "6985": {
       "nome": "Candè",
       "squadra": "Sassuolo",
       "ruolo": "D",
-      "probabilita": 30,
-      "titolare": false
+      "probabilita": 60,
+      "titolare": true
     },
     "6989": {
       "nome": "Tiago Gabriel",
@@ -3067,14 +3070,14 @@
       "nome": "Provstgaard",
       "squadra": "Lazio",
       "ruolo": "D",
-      "probabilita": 90,
-      "titolare": true
+      "probabilita": 55,
+      "titolare": false
     },
     "7014": {
       "nome": "Smolcic I.",
       "squadra": "Como",
       "ruolo": "D",
-      "probabilita": 55,
+      "probabilita": 50,
       "titolare": false
     },
     "7017": {
@@ -3088,15 +3091,8 @@
       "nome": "Pellegrino M.",
       "squadra": "Fiorentina",
       "ruolo": "A",
-      "probabilita": 90,
+      "probabilita": 80,
       "titolare": true
-    },
-    "7036": {
-      "nome": "Bakola",
-      "squadra": "Sassuolo",
-      "ruolo": "C",
-      "probabilita": 55,
-      "titolare": false
     },
     "7048": {
       "nome": "De Marzi",
@@ -3109,7 +3105,7 @@
       "nome": "Cacciamani",
       "squadra": "Torino",
       "ruolo": "C",
-      "probabilita": 85,
+      "probabilita": 90,
       "titolare": true
     },
     "7068": {
@@ -3119,19 +3115,26 @@
       "probabilita": 35,
       "titolare": false
     },
+    "7069": {
+      "nome": "Fortini",
+      "squadra": "Torino",
+      "ruolo": "D",
+      "probabilita": 40,
+      "titolare": false
+    },
     "7070": {
       "nome": "Sucic P.",
       "squadra": "Inter",
       "ruolo": "C",
-      "probabilita": 60,
-      "titolare": false
+      "probabilita": 80,
+      "titolare": true
     },
     "7071": {
       "nome": "Esposito F.P.",
       "squadra": "Inter",
       "ruolo": "A",
-      "probabilita": 80,
-      "titolare": true
+      "probabilita": 60,
+      "titolare": false
     },
     "7078": {
       "nome": "Mastantuono",
@@ -3144,22 +3147,36 @@
       "nome": "Jovanovic",
       "squadra": "Udinese",
       "ruolo": "C",
-      "probabilita": 20,
+      "probabilita": 15,
       "titolare": false
     },
     "7120": {
       "nome": "Lang",
       "squadra": "Napoli",
       "ruolo": "A",
-      "probabilita": 70,
+      "probabilita": 85,
       "titolare": true
+    },
+    "7125": {
+      "nome": "Idrissi R.",
+      "squadra": "Cagliari",
+      "ruolo": "D",
+      "probabilita": 25,
+      "titolare": false
     },
     "7126": {
       "nome": "Baturina",
       "squadra": "Como",
       "ruolo": "C",
-      "probabilita": 80,
+      "probabilita": 70,
       "titolare": true
+    },
+    "7127": {
+      "nome": "Addai",
+      "squadra": "Como",
+      "ruolo": "C",
+      "probabilita": 30,
+      "titolare": false
     },
     "7131": {
       "nome": "Floriani Mussolini",
@@ -3172,15 +3189,15 @@
       "nome": "Ordonez C.",
       "squadra": "Parma",
       "ruolo": "C",
-      "probabilita": 60,
+      "probabilita": 40,
       "titolare": false
     },
     "7146": {
       "nome": "Tourè I.",
       "squadra": "Monza",
       "ruolo": "C",
-      "probabilita": 70,
-      "titolare": true
+      "probabilita": 60,
+      "titolare": false
     },
     "7154": {
       "nome": "Odenthal",
@@ -3200,21 +3217,14 @@
       "nome": "Bayo V.",
       "squadra": "Udinese",
       "ruolo": "A",
-      "probabilita": 55,
+      "probabilita": 60,
       "titolare": false
     },
     "7162": {
       "nome": "Giovane",
       "squadra": "Napoli",
       "ruolo": "A",
-      "probabilita": 50,
-      "titolare": false
-    },
-    "7165": {
-      "nome": "Liteta",
-      "squadra": "Cagliari",
-      "ruolo": "C",
-      "probabilita": 55,
+      "probabilita": 60,
       "titolare": false
     },
     "7172": {
@@ -3228,14 +3238,14 @@
       "nome": "Joao Mario",
       "squadra": "Fiorentina",
       "ruolo": "D",
-      "probabilita": 75,
+      "probabilita": 70,
       "titolare": true
     },
     "7181": {
       "nome": "Wesley",
       "squadra": "Roma",
       "ruolo": "D",
-      "probabilita": 80,
+      "probabilita": 90,
       "titolare": true
     },
     "7182": {
@@ -3259,12 +3269,19 @@
       "probabilita": 80,
       "titolare": true
     },
+    "7202": {
+      "nome": "Ndiaye",
+      "squadra": "Parma",
+      "ruolo": "D",
+      "probabilita": 80,
+      "titolare": true
+    },
     "7203": {
       "nome": "Jashari",
       "squadra": "Milan",
       "ruolo": "C",
-      "probabilita": 55,
-      "titolare": false
+      "probabilita": 70,
+      "titolare": true
     },
     "7208": {
       "nome": "Miller L.",
@@ -3291,22 +3308,15 @@
       "nome": "Bernasconi",
       "squadra": "Atalanta",
       "ruolo": "D",
-      "probabilita": 80,
-      "titolare": true
+      "probabilita": 60,
+      "titolare": false
     },
     "7220": {
       "nome": "Belghali",
       "squadra": "Torino",
       "ruolo": "D",
-      "probabilita": 90,
+      "probabilita": 55,
       "titolare": true
-    },
-    "7223": {
-      "nome": "Vergara",
-      "squadra": "Napoli",
-      "ruolo": "C",
-      "probabilita": 60,
-      "titolare": false
     },
     "7232": {
       "nome": "Fernandez T.",
@@ -3333,7 +3343,7 @@
       "nome": "Siebert",
       "squadra": "Lecce",
       "ruolo": "D",
-      "probabilita": 40,
+      "probabilita": 55,
       "titolare": false
     },
     "7248": {
@@ -3347,35 +3357,35 @@
       "nome": "Stulic",
       "squadra": "Lecce",
       "ruolo": "A",
-      "probabilita": 70,
-      "titolare": true
+      "probabilita": 60,
+      "titolare": false
     },
     "7253": {
       "nome": "Bella-Kotchap",
       "squadra": "Venezia",
       "ruolo": "D",
-      "probabilita": 35,
+      "probabilita": 40,
       "titolare": false
     },
     "7255": {
       "nome": "Britschgi",
       "squadra": "Parma",
       "ruolo": "D",
-      "probabilita": 70,
+      "probabilita": 60,
       "titolare": true
     },
     "7260": {
       "nome": "Ziolkowski",
       "squadra": "Monza",
       "ruolo": "D",
-      "probabilita": 25,
+      "probabilita": 40,
       "titolare": false
     },
     "7268": {
       "nome": "Rodriguez Ju.",
       "squadra": "Cagliari",
       "ruolo": "D",
-      "probabilita": 90,
+      "probabilita": 80,
       "titolare": true
     },
     "7274": {
@@ -3392,26 +3402,19 @@
       "probabilita": 55,
       "titolare": false
     },
-    "7277": {
-      "nome": "Arena A.",
-      "squadra": "Roma",
-      "ruolo": "A",
-      "probabilita": 20,
-      "titolare": false
-    },
     "7294": {
       "nome": "Valdepenas",
       "squadra": "Fiorentina",
       "ruolo": "D",
-      "probabilita": 50,
+      "probabilita": 40,
       "titolare": false
     },
     "7301": {
       "nome": "Tornqvist",
       "squadra": "Monza",
       "ruolo": "P",
-      "probabilita": 90,
-      "titolare": true
+      "probabilita": 40,
+      "titolare": false
     },
     "7307": {
       "nome": "Lavelli",
@@ -3431,28 +3434,28 @@
       "nome": "Arizala",
       "squadra": "Udinese",
       "ruolo": "D",
-      "probabilita": 55,
+      "probabilita": 40,
       "titolare": false
     },
     "7314": {
       "nome": "Taylor K.",
       "squadra": "Lazio",
       "ruolo": "C",
-      "probabilita": 90,
+      "probabilita": 55,
       "titolare": true
     },
     "7317": {
       "nome": "Trepy",
       "squadra": "Cagliari",
       "ruolo": "A",
-      "probabilita": 60,
+      "probabilita": 50,
       "titolare": false
     },
     "7318": {
       "nome": "Gandelman",
       "squadra": "Lecce",
       "ruolo": "C",
-      "probabilita": 50,
+      "probabilita": 40,
       "titolare": false
     },
     "7319": {
@@ -3466,22 +3469,22 @@
       "nome": "Ngom",
       "squadra": "Lecce",
       "ruolo": "C",
-      "probabilita": 90,
+      "probabilita": 80,
       "titolare": true
     },
     "7326": {
       "nome": "Helland",
       "squadra": "Bologna",
       "ruolo": "D",
-      "probabilita": 55,
+      "probabilita": 50,
       "titolare": false
     },
     "7329": {
       "nome": "Obrador",
       "squadra": "Sassuolo",
       "ruolo": "D",
-      "probabilita": 40,
-      "titolare": false
+      "probabilita": 60,
+      "titolare": true
     },
     "7332": {
       "nome": "Bijlow",
@@ -3501,15 +3504,15 @@
       "nome": "Amorim",
       "squadra": "Genoa",
       "ruolo": "C",
-      "probabilita": 35,
+      "probabilita": 60,
       "titolare": false
     },
     "7342": {
       "nome": "Elphege",
       "squadra": "Parma",
       "ruolo": "A",
-      "probabilita": 55,
-      "titolare": false
+      "probabilita": 90,
+      "titolare": true
     },
     "7345": {
       "nome": "Przyborek",
@@ -3550,8 +3553,8 @@
       "nome": "Mendy P.",
       "squadra": "Cagliari",
       "ruolo": "A",
-      "probabilita": 90,
-      "titolare": true
+      "probabilita": 60,
+      "titolare": false
     },
     "7408": {
       "nome": "Lisman",
@@ -3566,13 +3569,6 @@
       "ruolo": "C",
       "probabilita": 55,
       "titolare": false
-    },
-    "7410": {
-      "nome": "Viery",
-      "squadra": "Fiorentina",
-      "ruolo": "D",
-      "probabilita": 85,
-      "titolare": true
     },
     "7411": {
       "nome": "Daffara",
@@ -3592,7 +3588,7 @@
       "nome": "Puczka",
       "squadra": "Genoa",
       "ruolo": "D",
-      "probabilita": 55,
+      "probabilita": 40,
       "titolare": false
     },
     "7414": {
@@ -3613,21 +3609,28 @@
       "nome": "Alajbegovic",
       "squadra": "Juventus",
       "ruolo": "C",
-      "probabilita": 60,
+      "probabilita": 50,
       "titolare": false
     },
     "7449": {
       "nome": "Rrahmani Al.",
       "squadra": "Venezia",
       "ruolo": "A",
-      "probabilita": 50,
+      "probabilita": 55,
       "titolare": false
     },
     "7453": {
       "nome": "Havel",
       "squadra": "Genoa",
       "ruolo": "A",
-      "probabilita": 30,
+      "probabilita": 25,
+      "titolare": false
+    },
+    "7454": {
+      "nome": "Gomes",
+      "squadra": "Venezia",
+      "ruolo": "D",
+      "probabilita": 20,
       "titolare": false
     },
     "7456": {
@@ -3665,6 +3668,13 @@
       "probabilita": 90,
       "titolare": true
     },
+    "7469": {
+      "nome": "Bracaglia",
+      "squadra": "Frosinone",
+      "ruolo": "D",
+      "probabilita": 90,
+      "titolare": true
+    },
     "7472": {
       "nome": "Calò",
       "squadra": "Frosinone",
@@ -3697,7 +3707,7 @@
       "nome": "Colombo L.",
       "squadra": "Monza",
       "ruolo": "C",
-      "probabilita": 55,
+      "probabilita": 60,
       "titolare": false
     },
     "7481": {
@@ -3718,7 +3728,7 @@
       "nome": "Alhassane",
       "squadra": "Bologna",
       "ruolo": "D",
-      "probabilita": 50,
+      "probabilita": 60,
       "titolare": false
     },
     "7484": {
@@ -3746,15 +3756,15 @@
       "nome": "Diawara S.",
       "squadra": "Milan",
       "ruolo": "D",
-      "probabilita": 75,
+      "probabilita": 60,
       "titolare": true
     },
     "7526": {
       "nome": "Comert",
       "squadra": "Torino",
       "ruolo": "D",
-      "probabilita": 30,
-      "titolare": false
+      "probabilita": 80,
+      "titolare": true
     },
     "7528": {
       "nome": "Amondarain",
@@ -3767,22 +3777,15 @@
       "nome": "Koulierakis",
       "squadra": "Roma",
       "ruolo": "D",
-      "probabilita": 40,
+      "probabilita": 30,
       "titolare": false
     },
     "7532": {
       "nome": "Kofler",
       "squadra": "Cagliari",
       "ruolo": "D",
-      "probabilita": 80,
+      "probabilita": 60,
       "titolare": true
-    },
-    "7533": {
-      "nome": "Happonen",
-      "squadra": "Bologna",
-      "ruolo": "P",
-      "probabilita": 1,
-      "titolare": false
     },
     "7534": {
       "nome": "Renzetti",
@@ -3795,14 +3798,14 @@
       "nome": "Fitz-Jim",
       "squadra": "Torino",
       "ruolo": "C",
-      "probabilita": 75,
-      "titolare": true
+      "probabilita": 55,
+      "titolare": false
     },
     "7536": {
       "nome": "Diallo O.",
       "squadra": "Parma",
       "ruolo": "C",
-      "probabilita": 30,
+      "probabilita": 25,
       "titolare": false
     },
     "7537": {
@@ -3816,7 +3819,7 @@
       "nome": "Halhal",
       "squadra": "Venezia",
       "ruolo": "D",
-      "probabilita": 85,
+      "probabilita": 90,
       "titolare": true
     },
     "7540": {
@@ -3830,14 +3833,14 @@
       "nome": "Robinson J.",
       "squadra": "Monza",
       "ruolo": "A",
-      "probabilita": 80,
+      "probabilita": 90,
       "titolare": true
     },
     "7547": {
       "nome": "Kevin Carlos",
       "squadra": "Cagliari",
       "ruolo": "A",
-      "probabilita": 60,
+      "probabilita": 55,
       "titolare": false
     },
     "7551": {
@@ -3858,8 +3861,8 @@
       "nome": "Mora",
       "squadra": "Roma",
       "ruolo": "C",
-      "probabilita": 80,
-      "titolare": true
+      "probabilita": 60,
+      "titolare": false
     },
     "7560": {
       "nome": "Pisseri",
@@ -3872,14 +3875,14 @@
       "nome": "Lontani",
       "squadra": "Parma",
       "ruolo": "A",
-      "probabilita": 85,
-      "titolare": true
+      "probabilita": 60,
+      "titolare": false
     },
     "7563": {
       "nome": "Favasuli",
       "squadra": "Napoli",
       "ruolo": "D",
-      "probabilita": 40,
+      "probabilita": 55,
       "titolare": false
     },
     "7568": {
@@ -3893,7 +3896,7 @@
       "nome": "Comotto",
       "squadra": "Milan",
       "ruolo": "C",
-      "probabilita": 20,
+      "probabilita": 15,
       "titolare": false
     },
     "7573": {
@@ -3907,43 +3910,36 @@
       "nome": "Foe Ondoa",
       "squadra": "Monza",
       "ruolo": "C",
-      "probabilita": 70,
-      "titolare": true
+      "probabilita": 55,
+      "titolare": false
     },
     "7575": {
       "nome": "Mout",
       "squadra": "Monza",
       "ruolo": "C",
-      "probabilita": 35,
+      "probabilita": 30,
       "titolare": false
     },
     "7579": {
       "nome": "Massolin",
       "squadra": "Cagliari",
       "ruolo": "C",
-      "probabilita": 70,
-      "titolare": true
+      "probabilita": 35,
+      "titolare": false
     },
     "7581": {
       "nome": "Konate A.",
       "squadra": "Parma",
       "ruolo": "C",
-      "probabilita": 25,
-      "titolare": false
-    },
-    "7591": {
-      "nome": "Kulla",
-      "squadra": "Sassuolo",
-      "ruolo": "A",
-      "probabilita": 10,
+      "probabilita": 20,
       "titolare": false
     },
     "7599": {
       "nome": "Lulli",
       "squadra": "Roma",
       "ruolo": "D",
-      "probabilita": 60,
-      "titolare": false
+      "probabilita": 55,
+      "titolare": true
     },
     "7600": {
       "nome": "Osmajic",
@@ -3963,8 +3959,8 @@
       "nome": "Tchato",
       "squadra": "Frosinone",
       "ruolo": "D",
-      "probabilita": 80,
-      "titolare": true
+      "probabilita": 60,
+      "titolare": false
     },
     "7608": {
       "nome": "Wiafe",
@@ -3972,13 +3968,6 @@
       "ruolo": "C",
       "probabilita": 60,
       "titolare": false
-    },
-    "7610": {
-      "nome": "Birligea",
-      "squadra": "Frosinone",
-      "ruolo": "A",
-      "probabilita": 70,
-      "titolare": true
     },
     "7611": {
       "nome": "Mrozek",
@@ -3991,21 +3980,21 @@
       "nome": "Bobcek",
       "squadra": "Frosinone",
       "ruolo": "A",
-      "probabilita": 60,
-      "titolare": false
-    },
-    "7615": {
-      "nome": "Drobnic",
-      "squadra": "Parma",
-      "ruolo": "D",
-      "probabilita": 20,
-      "titolare": false
+      "probabilita": 90,
+      "titolare": true
     },
     "7618": {
       "nome": "Hutchinson",
       "squadra": "Milan",
       "ruolo": "C",
       "probabilita": 60,
+      "titolare": false
+    },
+    "7619": {
+      "nome": "Monteiro J.",
+      "squadra": "Lecce",
+      "ruolo": "C",
+      "probabilita": 55,
       "titolare": false
     },
     "7620": {
@@ -4040,15 +4029,15 @@
       "nome": "Goncalves P.",
       "squadra": "Fiorentina",
       "ruolo": "C",
-      "probabilita": 70,
+      "probabilita": 55,
       "titolare": true
     },
     "7628": {
       "nome": "Sierro",
       "squadra": "Parma",
       "ruolo": "C",
-      "probabilita": 90,
-      "titolare": true
+      "probabilita": 60,
+      "titolare": false
     },
     "7629": {
       "nome": "Libra",
@@ -4061,28 +4050,21 @@
       "nome": "Sugamele",
       "squadra": "Cagliari",
       "ruolo": "A",
-      "probabilita": 30,
+      "probabilita": 25,
       "titolare": false
     },
     "7633": {
       "nome": "Obric",
       "squadra": "Atalanta",
       "ruolo": "D",
-      "probabilita": 50,
-      "titolare": false
-    },
-    "7634": {
-      "nome": "Sulev",
-      "squadra": "Cagliari",
-      "ruolo": "C",
-      "probabilita": 15,
+      "probabilita": 25,
       "titolare": false
     },
     "7647": {
       "nome": "Esteban",
       "squadra": "Lecce",
       "ruolo": "A",
-      "probabilita": 50,
+      "probabilita": 40,
       "titolare": false
     },
     "7652": {
@@ -4096,21 +4078,21 @@
       "nome": "Sonzogni",
       "squadra": "Atalanta",
       "ruolo": "P",
-      "probabilita": 1,
+      "probabilita": 5,
       "titolare": false
     },
     "7654": {
       "nome": "Plaia",
       "squadra": "Atalanta",
       "ruolo": "D",
-      "probabilita": 15,
+      "probabilita": 10,
       "titolare": false
     },
     "7655": {
       "nome": "Idele",
       "squadra": "Atalanta",
       "ruolo": "D",
-      "probabilita": 15,
+      "probabilita": 10,
       "titolare": false
     },
     "7657": {
@@ -4120,25 +4102,11 @@
       "probabilita": 20,
       "titolare": false
     },
-    "7658": {
-      "nome": "Melnyk",
-      "squadra": "Napoli",
-      "ruolo": "D",
-      "probabilita": 15,
-      "titolare": false
-    },
-    "7659": {
-      "nome": "Lieto",
-      "squadra": "Napoli",
-      "ruolo": "D",
-      "probabilita": 15,
-      "titolare": false
-    },
     "7662": {
       "nome": "Grandu",
       "squadra": "Cagliari",
       "ruolo": "D",
-      "probabilita": 25,
+      "probabilita": 40,
       "titolare": false
     }
   }
