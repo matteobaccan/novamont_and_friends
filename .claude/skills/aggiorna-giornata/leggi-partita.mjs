@@ -30,7 +30,7 @@ import { pathToFileURL } from 'node:url';
 // Le icone degli eventi, con la chiave che usa il sito e il peso sul voto.
 // Ognuna è verificata sulla pagina di Real Pattagghiu-Partizan Tirana
 // (giornata 6) contro i dati già pubblicati. Quelle che non si sono ancora
-// viste (espulsione, autogol, rigore sbagliato, rigore parato) mancano
+// viste (autogol, rigore parato) mancano
 // apposta: alla prima che compare il lettore si ferma e dice il nome
 // dell'icona, invece di indovinarlo.
 export const EVENTI_ICONA = {
@@ -40,6 +40,8 @@ export const EVENTI_ICONA = {
     softAssists: { chiave: 'assist', peso: 1 },
     goldAssists: { chiave: 'assist', peso: 1 },
     yellowCards: { chiave: 'amm', peso: -0.5 },
+    redCards: { chiave: 'esp', peso: -1 },
+    missedPenalties: { chiave: 'rigSbagliato', peso: -3 },
     concededGoals: { chiave: 'golSubiti', peso: -1 },
     manOfTheMatch: { chiave: null, peso: 0 }       // migliore in campo: non muove il voto
 };
